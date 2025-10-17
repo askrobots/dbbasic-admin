@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Themes - DBBASIC Studio</title>
+    <link rel="stylesheet" href="../../static/css/admin.css">
+</head>
+<body>
+    <div class="studio-container">
+        <header class="studio-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">DBBASIC Studio</span>
+            </div>
+            <div class="header-actions">
+                <span class="project-name">myblog/</span>
+                <button class="btn-icon" title="Deploy">🚀</button>
+                <button class="btn-icon" title="Settings">⚙️</button>
+            </div>
+        </header>
+
+        <div class="studio-layout">
+            <nav class="sidebar">
+                <a href="../../index.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Dashboard</span>
+                </a>
+                <a href="code.html" class="nav-item">
+                    <span class="nav-icon">💻</span>
+                    <span class="nav-label">Code</span>
+                </a>
+                <a href="database.html" class="nav-item">
+                    <span class="nav-icon">🗄️</span>
+                    <span class="nav-label">Database</span>
+                </a>
+                <a href="posts/list.html" class="nav-item">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-label">Posts</span>
+                </a>
+                <a href="users/list.html" class="nav-item">
+                    <span class="nav-icon">👥</span>
+                    <span class="nav-label">Users</span>
+                </a>
+                <a href="themes.html" class="nav-item active">
+                    <span class="nav-icon">🎨</span>
+                    <span class="nav-label">Themes</span>
+                </a>
+                <div class="nav-divider"></div>
+                <a href="metrics.html" class="nav-item">
+                    <span class="nav-icon">📈</span>
+                    <span class="nav-label">Metrics</span>
+                </a>
+                <a href="analytics.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Analytics</span>
+                </a>
+                <a href="jobs.html" class="nav-item">
+                    <span class="nav-icon">⏰</span>
+                    <span class="nav-label">Jobs</span>
+                </a>
+                <a href="logs.html" class="nav-item">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Logs</span>
+                </a>
+                <a href="deploy.html" class="nav-item">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-label">Deploy</span>
+                </a>
+                <a href="settings.html" class="nav-item">
+                    <span class="nav-icon">⚙️</span>
+                    <span class="nav-label">Settings</span>
+                </a>
+            </nav>
+
+            <main class="main-content">
+                <div class="content-header">
+                    <div>
+                        <h1>Themes</h1>
+                        <div class="breadcrumb">Home / Themes</div>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn-secondary">+ Install Theme</button>
+                        <button class="btn-primary">Customize</button>
+                    </div>
+                </div>
+
+                <!-- Current Theme -->
+                <div class="card">
+                    <h2>Current Theme</h2>
+                    <div class="current-theme">
+                        <div class="theme-preview-large">
+                            <img src="https://placehold.co/800x500/3b82f6/ffffff?text=Default+Theme+Preview" alt="Current theme">
+                        </div>
+                        <div class="current-theme-info">
+                            <div class="theme-header">
+                                <div>
+                                    <h3>Default</h3>
+                                    <div class="theme-meta">by DBBASIC • Version 1.0.0</div>
+                                </div>
+                                <span class="badge badge-green">Active</span>
+                            </div>
+                            <p class="theme-description">
+                                Clean, modern theme with a focus on readability and simplicity.
+                                Perfect for blogs, documentation, and content-focused sites.
+                            </p>
+                            <div class="theme-features">
+                                <div class="feature-tag">✓ Responsive</div>
+                                <div class="feature-tag">✓ Dark Mode</div>
+                                <div class="feature-tag">✓ SEO Optimized</div>
+                                <div class="feature-tag">✓ Fast Loading</div>
+                            </div>
+                            <div class="theme-actions">
+                                <button class="btn-primary">Customize</button>
+                                <button class="btn-secondary">Preview Live Site →</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Available Themes -->
+                <div class="card">
+                    <h2>Available Themes</h2>
+                    <div class="themes-grid">
+                        <!-- Theme 1: Minimal -->
+                        <div class="theme-card">
+                            <div class="theme-preview">
+                                <img src="https://placehold.co/400x300/64748b/ffffff?text=Minimal" alt="Minimal theme">
+                                <div class="theme-overlay">
+                                    <button class="btn-preview">Preview</button>
+                                </div>
+                            </div>
+                            <div class="theme-info">
+                                <div class="theme-name">Minimal</div>
+                                <div class="theme-author">by DBBASIC</div>
+                                <div class="theme-description-short">Ultra-clean design for distraction-free reading</div>
+                                <div class="theme-card-actions">
+                                    <button class="btn-primary-small">Activate</button>
+                                    <button class="btn-secondary-small">Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Theme 2: Magazine -->
+                        <div class="theme-card">
+                            <div class="theme-preview">
+                                <img src="https://placehold.co/400x300/10b981/ffffff?text=Magazine" alt="Magazine theme">
+                                <div class="theme-overlay">
+                                    <button class="btn-preview">Preview</button>
+                                </div>
+                            </div>
+                            <div class="theme-info">
+                                <div class="theme-name">Magazine</div>
+                                <div class="theme-author">by DBBASIC</div>
+                                <div class="theme-description-short">Grid-based layout perfect for news and media</div>
+                                <div class="theme-card-actions">
+                                    <button class="btn-primary-small">Activate</button>
+                                    <button class="btn-secondary-small">Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Theme 3: Portfolio -->
+                        <div class="theme-card">
+                            <div class="theme-preview">
+                                <img src="https://placehold.co/400x300/8b5cf6/ffffff?text=Portfolio" alt="Portfolio theme">
+                                <div class="theme-overlay">
+                                    <button class="btn-preview">Preview</button>
+                                </div>
+                            </div>
+                            <div class="theme-info">
+                                <div class="theme-name">Portfolio</div>
+                                <div class="theme-author">by DBBASIC</div>
+                                <div class="theme-description-short">Showcase your work with style and elegance</div>
+                                <div class="theme-card-actions">
+                                    <button class="btn-primary-small">Activate</button>
+                                    <button class="btn-secondary-small">Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Theme 4: Documentation -->
+                        <div class="theme-card">
+                            <div class="theme-preview">
+                                <img src="https://placehold.co/400x300/f59e0b/ffffff?text=Docs" alt="Documentation theme">
+                                <div class="theme-overlay">
+                                    <button class="btn-preview">Preview</button>
+                                </div>
+                            </div>
+                            <div class="theme-info">
+                                <div class="theme-name">Documentation</div>
+                                <div class="theme-author">by DBBASIC</div>
+                                <div class="theme-description-short">Perfect for technical documentation and guides</div>
+                                <div class="theme-card-actions">
+                                    <button class="btn-primary-small">Activate</button>
+                                    <button class="btn-secondary-small">Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Theme 5: Business -->
+                        <div class="theme-card">
+                            <div class="theme-preview">
+                                <img src="https://placehold.co/400x300/ef4444/ffffff?text=Business" alt="Business theme">
+                                <div class="theme-overlay">
+                                    <button class="btn-preview">Preview</button>
+                                </div>
+                            </div>
+                            <div class="theme-info">
+                                <div class="theme-name">Business</div>
+                                <div class="theme-author">by DBBASIC</div>
+                                <div class="theme-description-short">Professional theme for corporate websites</div>
+                                <div class="theme-card-actions">
+                                    <button class="btn-primary-small">Activate</button>
+                                    <button class="btn-secondary-small">Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Theme 6: Dark -->
+                        <div class="theme-card">
+                            <div class="theme-preview">
+                                <img src="https://placehold.co/400x300/1e293b/94a3b8?text=Dark" alt="Dark theme">
+                                <div class="theme-overlay">
+                                    <button class="btn-preview">Preview</button>
+                                </div>
+                            </div>
+                            <div class="theme-info">
+                                <div class="theme-name">Dark</div>
+                                <div class="theme-author">by DBBASIC</div>
+                                <div class="theme-description-short">Beautiful dark mode theme for night reading</div>
+                                <div class="theme-card-actions">
+                                    <button class="btn-primary-small">Activate</button>
+                                    <button class="btn-secondary-small">Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Theme Customization -->
+                <div class="card">
+                    <h2>Theme Customization</h2>
+                    <div class="customization-grid">
+                        <div class="customization-section">
+                            <h3>Colors</h3>
+                            <div class="color-pickers">
+                                <div class="color-picker-item">
+                                    <label>Primary Color</label>
+                                    <div class="color-input">
+                                        <input type="color" value="#3b82f6">
+                                        <input type="text" value="#3b82f6" class="form-input-small">
+                                    </div>
+                                </div>
+                                <div class="color-picker-item">
+                                    <label>Background</label>
+                                    <div class="color-input">
+                                        <input type="color" value="#ffffff">
+                                        <input type="text" value="#ffffff" class="form-input-small">
+                                    </div>
+                                </div>
+                                <div class="color-picker-item">
+                                    <label>Text Color</label>
+                                    <div class="color-input">
+                                        <input type="color" value="#0f172a">
+                                        <input type="text" value="#0f172a" class="form-input-small">
+                                    </div>
+                                </div>
+                                <div class="color-picker-item">
+                                    <label>Accent</label>
+                                    <div class="color-input">
+                                        <input type="color" value="#10b981">
+                                        <input type="text" value="#10b981" class="form-input-small">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="customization-section">
+                            <h3>Typography</h3>
+                            <div class="typography-controls">
+                                <div class="form-group">
+                                    <label>Font Family</label>
+                                    <select class="form-select">
+                                        <option selected>System Default</option>
+                                        <option>Inter</option>
+                                        <option>Roboto</option>
+                                        <option>Open Sans</option>
+                                        <option>Lora</option>
+                                        <option>Merriweather</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Base Font Size</label>
+                                    <select class="form-select">
+                                        <option>14px</option>
+                                        <option selected>16px</option>
+                                        <option>18px</option>
+                                        <option>20px</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Heading Font</label>
+                                    <select class="form-select">
+                                        <option selected>Same as Body</option>
+                                        <option>Serif</option>
+                                        <option>Sans Serif</option>
+                                        <option>Monospace</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="customization-section">
+                            <h3>Layout</h3>
+                            <div class="layout-controls">
+                                <div class="form-group">
+                                    <label>Max Width</label>
+                                    <select class="form-select">
+                                        <option>800px</option>
+                                        <option>1000px</option>
+                                        <option selected>1200px</option>
+                                        <option>1400px</option>
+                                        <option>Full Width</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Sidebar Position</label>
+                                    <select class="form-select">
+                                        <option>No Sidebar</option>
+                                        <option selected>Right</option>
+                                        <option>Left</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Header Style</label>
+                                    <select class="form-select">
+                                        <option selected>Default</option>
+                                        <option>Minimal</option>
+                                        <option>Centered</option>
+                                        <option>Full Width</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="customization-section">
+                            <h3>Features</h3>
+                            <div class="features-toggles">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" checked>
+                                    <span>Dark Mode Toggle</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" checked>
+                                    <span>Search Bar</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" checked>
+                                    <span>Social Share Buttons</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox">
+                                    <span>Author Bio</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" checked>
+                                    <span>Related Posts</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" checked>
+                                    <span>Comments Section</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="customization-actions">
+                        <button class="btn-secondary">Reset to Defaults</button>
+                        <button class="btn-primary">Save Changes</button>
+                    </div>
+                </div>
+
+                <!-- Custom CSS -->
+                <div class="card">
+                    <h2>Custom CSS</h2>
+                    <div class="form-group">
+                        <label for="custom_css">Add your own CSS to further customize your theme</label>
+                        <textarea id="custom_css" class="form-textarea code-textarea" rows="10" placeholder="/* Your custom CSS here */
+
+.site-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.post-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+}</textarea>
+                    </div>
+                    <button class="btn-primary">Save Custom CSS</button>
+                </div>
+
+                <!-- Theme Files -->
+                <div class="card">
+                    <h2>Theme Files</h2>
+                    <div class="theme-files">
+                        <div class="file-tree-simple">
+                            <div class="file-item">
+                                <span class="file-icon">📁</span>
+                                <span class="file-name">themes/default/</span>
+                            </div>
+                            <div class="file-children">
+                                <div class="file-item">
+                                    <span class="file-icon">📄</span>
+                                    <span class="file-name">base.html</span>
+                                    <button class="btn-icon-small">✏️</button>
+                                </div>
+                                <div class="file-item">
+                                    <span class="file-icon">📄</span>
+                                    <span class="file-name">home.html</span>
+                                    <button class="btn-icon-small">✏️</button>
+                                </div>
+                                <div class="file-item">
+                                    <span class="file-icon">📄</span>
+                                    <span class="file-name">post.html</span>
+                                    <button class="btn-icon-small">✏️</button>
+                                </div>
+                                <div class="file-item">
+                                    <span class="file-icon">🎨</span>
+                                    <span class="file-name">style.css</span>
+                                    <button class="btn-icon-small">✏️</button>
+                                </div>
+                                <div class="file-item">
+                                    <span class="file-icon">⚙️</span>
+                                    <span class="file-name">theme.json</span>
+                                    <button class="btn-icon-small">✏️</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Create Theme -->
+                <div class="card">
+                    <h2>Create Your Own Theme</h2>
+                    <p>Start with a blank template or duplicate an existing theme to create your own custom design.</p>
+                    <div class="create-theme-actions">
+                        <button class="btn-secondary">Duplicate Current Theme</button>
+                        <button class="btn-primary">Create Blank Theme</button>
+                    </div>
+                </div>
+            </main>
+
+            <aside class="ai-assistant">
+                <div class="ai-header">
+                    <span class="ai-icon">🤖</span>
+                    <span class="ai-title">AI Assistant</span>
+                    <button class="ai-toggle">−</button>
+                </div>
+
+                <div class="ai-content">
+                    <div class="ai-messages">
+                        <div class="ai-message ai-message-assistant">
+                            <div class="message-content">
+                                I can help you customize your theme, create custom CSS, or build a theme from scratch. What would you like to do?
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ai-suggestions">
+                        <div class="suggestion-title">Try asking:</div>
+                        <button class="suggestion-btn">"Make the header sticky"</button>
+                        <button class="suggestion-btn">"Add a hero section"</button>
+                        <button class="suggestion-btn">"Create a dark mode"</button>
+                        <button class="suggestion-btn">"Design a new theme"</button>
+                    </div>
+
+                    <div class="ai-input">
+                        <textarea placeholder="Ask AI about themes..." rows="3"></textarea>
+                        <button class="btn-primary">Send</button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <style>
+        .current-theme {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .theme-preview-large {
+            border-radius: 0.5rem;
+            overflow: hidden;
+            border: 1px solid var(--color-border);
+        }
+
+        .theme-preview-large img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .current-theme-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .theme-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .theme-header h3 {
+            font-size: 1.5rem;
+            margin: 0 0 0.25rem 0;
+        }
+
+        .theme-meta {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+        }
+
+        .theme-description {
+            color: var(--color-text-muted);
+            line-height: 1.6;
+        }
+
+        .theme-features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .feature-tag {
+            padding: 0.375rem 0.75rem;
+            background: var(--color-bg);
+            border-radius: 0.25rem;
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+
+        .theme-actions {
+            display: flex;
+            gap: 1rem;
+            margin-top: auto;
+        }
+
+        .themes-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        .theme-card {
+            border: 1px solid var(--color-border);
+            border-radius: 0.5rem;
+            overflow: hidden;
+            transition: all 0.15s;
+        }
+
+        .theme-card:hover {
+            box-shadow: var(--shadow-lg);
+        }
+
+        .theme-preview {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .theme-preview img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .theme-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.15s;
+        }
+
+        .theme-card:hover .theme-overlay {
+            opacity: 1;
+        }
+
+        .btn-preview {
+            padding: 0.5rem 1.5rem;
+            background: white;
+            color: var(--color-text);
+            border: none;
+            border-radius: 0.375rem;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .theme-info {
+            padding: 1rem;
+        }
+
+        .theme-name {
+            font-weight: 600;
+            font-size: 1.125rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .theme-author {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+            margin-bottom: 0.75rem;
+        }
+
+        .theme-description-short {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+            margin-bottom: 1rem;
+            line-height: 1.5;
+        }
+
+        .theme-card-actions {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .customization-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+        }
+
+        .customization-section h3 {
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .color-pickers {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .color-picker-item label {
+            display: block;
+            font-size: 0.875rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .color-input {
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .color-input input[type="color"] {
+            width: 3rem;
+            height: 3rem;
+            border: 1px solid var(--color-border);
+            border-radius: 0.375rem;
+            cursor: pointer;
+        }
+
+        .form-input-small {
+            padding: 0.5rem;
+            border: 1px solid var(--color-border);
+            border-radius: 0.375rem;
+            font-family: monospace;
+            flex: 1;
+        }
+
+        .typography-controls,
+        .layout-controls {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .features-toggles {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .customization-actions {
+            display: flex;
+            justify-content: flex-end;
+            gap: 1rem;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--color-border);
+        }
+
+        .code-textarea {
+            font-family: 'Monaco', 'Menlo', monospace;
+            font-size: 0.875rem;
+        }
+
+        .theme-files {
+            background: var(--color-bg);
+            padding: 1rem;
+            border-radius: 0.5rem;
+        }
+
+        .file-tree-simple {
+            font-family: monospace;
+            font-size: 0.875rem;
+        }
+
+        .file-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem;
+            border-radius: 0.25rem;
+        }
+
+        .file-item:hover {
+            background: var(--color-surface);
+        }
+
+        .file-icon {
+            font-size: 1rem;
+        }
+
+        .file-name {
+            flex: 1;
+        }
+
+        .file-children {
+            padding-left: 1.5rem;
+        }
+
+        .create-theme-actions {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+    </style>
+</body>
+</html>

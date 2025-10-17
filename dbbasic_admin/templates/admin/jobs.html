@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jobs - DBBASIC Studio</title>
+    <link rel="stylesheet" href="../../static/css/admin.css">
+</head>
+<body>
+    <div class="studio-container">
+        <header class="studio-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">DBBASIC Studio</span>
+            </div>
+            <div class="header-actions">
+                <span class="project-name">myblog/</span>
+                <button class="btn-icon" title="Deploy">🚀</button>
+                <button class="btn-icon" title="Settings">⚙️</button>
+            </div>
+        </header>
+
+        <div class="studio-layout">
+            <nav class="sidebar">
+                <a href="../../index.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Dashboard</span>
+                </a>
+                <a href="database.html" class="nav-item">
+                    <span class="nav-icon">🗄️</span>
+                    <span class="nav-label">Database</span>
+                </a>
+                <a href="posts/list.html" class="nav-item">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-label">Posts</span>
+                </a>
+                <a href="users/list.html" class="nav-item">
+                    <span class="nav-icon">👥</span>
+                    <span class="nav-label">Users</span>
+                </a>
+                <div class="nav-divider"></div>
+                <a href="jobs.html" class="nav-item active">
+                    <span class="nav-icon">⏰</span>
+                    <span class="nav-label">Jobs</span>
+                </a>
+                <a href="logs.html" class="nav-item">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Logs</span>
+                </a>
+                <a href="deploy.html" class="nav-item">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-label">Deploy</span>
+                </a>
+            </nav>
+
+            <main class="main-content">
+                <div class="content-header">
+                    <div>
+                        <h1>Background Jobs</h1>
+                        <div class="breadcrumb">Home / Jobs</div>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn-primary">+ New Job</button>
+                    </div>
+                </div>
+
+                <!-- Job Queue Status -->
+                <div class="card">
+                    <h2>Queue Status</h2>
+                    <div class="queue-stats">
+                        <div class="queue-stat">
+                            <div class="queue-stat-icon">⏳</div>
+                            <div class="queue-stat-content">
+                                <div class="queue-stat-value">3</div>
+                                <div class="queue-stat-label">Pending</div>
+                            </div>
+                        </div>
+                        <div class="queue-stat">
+                            <div class="queue-stat-icon">⚡</div>
+                            <div class="queue-stat-content">
+                                <div class="queue-stat-value">2</div>
+                                <div class="queue-stat-label">Running</div>
+                            </div>
+                        </div>
+                        <div class="queue-stat">
+                            <div class="queue-stat-icon">✅</div>
+                            <div class="queue-stat-content">
+                                <div class="queue-stat-value">1,234</div>
+                                <div class="queue-stat-label">Completed</div>
+                            </div>
+                        </div>
+                        <div class="queue-stat">
+                            <div class="queue-stat-icon">❌</div>
+                            <div class="queue-stat-content">
+                                <div class="queue-stat-value">12</div>
+                                <div class="queue-stat-label">Failed</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Active Jobs -->
+                <div class="card">
+                    <div class="table-header">
+                        <h2>Active Jobs</h2>
+                        <button class="btn-secondary-small">⟳ Refresh</button>
+                    </div>
+
+                    <div class="jobs-list">
+                        <div class="job-item job-running">
+                            <div class="job-status">
+                                <div class="job-status-icon">⚡</div>
+                                <div class="job-status-text">Running</div>
+                            </div>
+                            <div class="job-info">
+                                <div class="job-name">resize_images</div>
+                                <div class="job-meta">Processing uploads • Started 2m ago</div>
+                                <div class="job-progress">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 65%"></div>
+                                    </div>
+                                    <div class="progress-text">13 of 20 images processed (65%)</div>
+                                </div>
+                            </div>
+                            <div class="job-actions">
+                                <button class="btn-secondary-small">View Logs</button>
+                                <button class="btn-danger-outline-small">Cancel</button>
+                            </div>
+                        </div>
+
+                        <div class="job-item job-running">
+                            <div class="job-status">
+                                <div class="job-status-icon">⚡</div>
+                                <div class="job-status-text">Running</div>
+                            </div>
+                            <div class="job-info">
+                                <div class="job-name">send_newsletter</div>
+                                <div class="job-meta">Email batch processing • Started 5m ago</div>
+                                <div class="job-progress">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 30%"></div>
+                                    </div>
+                                    <div class="progress-text">30 of 100 emails sent (30%)</div>
+                                </div>
+                            </div>
+                            <div class="job-actions">
+                                <button class="btn-secondary-small">View Logs</button>
+                                <button class="btn-danger-outline-small">Cancel</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pending Jobs -->
+                <div class="card">
+                    <div class="table-header">
+                        <h2>Pending Jobs (3)</h2>
+                    </div>
+
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Job</th>
+                                    <th>Priority</th>
+                                    <th>Scheduled For</th>
+                                    <th>Created</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="job-cell">
+                                            <strong>cleanup_old_logs</strong>
+                                            <div class="job-cell-meta">Remove logs older than 30 days</div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-yellow">Medium</span></td>
+                                    <td>In 5 minutes</td>
+                                    <td>2m ago</td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <button class="btn-icon" title="Run Now">▶️</button>
+                                            <button class="btn-icon" title="Cancel">❌</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="job-cell">
+                                            <strong>backup_database</strong>
+                                            <div class="job-cell-meta">Daily database backup</div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-green">Low</span></td>
+                                    <td>Tomorrow at 2:00 AM</td>
+                                    <td>1h ago</td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <button class="btn-icon" title="Run Now">▶️</button>
+                                            <button class="btn-icon" title="Cancel">❌</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="job-cell">
+                                            <strong>regenerate_thumbnails</strong>
+                                            <div class="job-cell-meta">Rebuild all image thumbnails</div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-yellow">Medium</span></td>
+                                    <td>In 30 minutes</td>
+                                    <td>10m ago</td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <button class="btn-icon" title="Run Now">▶️</button>
+                                            <button class="btn-icon" title="Cancel">❌</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Recent Jobs -->
+                <div class="card">
+                    <div class="table-header">
+                        <h2>Recent Jobs</h2>
+                        <button class="btn-secondary-small">View All</button>
+                    </div>
+
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Job</th>
+                                    <th>Status</th>
+                                    <th>Duration</th>
+                                    <th>Completed</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="job-cell">
+                                            <strong>process_uploads</strong>
+                                            <div class="job-cell-meta">Processed 45 files</div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-green">✓ Success</span></td>
+                                    <td>2m 34s</td>
+                                    <td>10m ago</td>
+                                    <td>
+                                        <button class="btn-icon" title="View Logs">📋</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="job-cell">
+                                            <strong>send_welcome_email</strong>
+                                            <div class="job-cell-meta">Email to alice@example.com</div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-green">✓ Success</span></td>
+                                    <td>1.2s</td>
+                                    <td>4h ago</td>
+                                    <td>
+                                        <button class="btn-icon" title="View Logs">📋</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="job-cell">
+                                            <strong>export_analytics</strong>
+                                            <div class="job-cell-meta">Export to CSV failed</div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-red">✗ Failed</span></td>
+                                    <td>0.5s</td>
+                                    <td>1d ago</td>
+                                    <td>
+                                        <button class="btn-icon" title="View Logs">📋</button>
+                                        <button class="btn-icon" title="Retry">⟳</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Scheduled Jobs (Cron) -->
+                <div class="card">
+                    <h2>Scheduled Jobs</h2>
+                    <div class="scheduled-jobs">
+                        <div class="scheduled-job">
+                            <div class="scheduled-job-icon">⏰</div>
+                            <div class="scheduled-job-info">
+                                <div class="scheduled-job-name">backup_database</div>
+                                <div class="scheduled-job-schedule">Every day at 2:00 AM</div>
+                                <div class="scheduled-job-meta">Last run: 1 day ago • Next run: In 10 hours</div>
+                            </div>
+                            <div class="scheduled-job-actions">
+                                <button class="btn-secondary-small">Edit</button>
+                                <button class="btn-secondary-small">Run Now</button>
+                            </div>
+                        </div>
+
+                        <div class="scheduled-job">
+                            <div class="scheduled-job-icon">⏰</div>
+                            <div class="scheduled-job-info">
+                                <div class="scheduled-job-name">cleanup_sessions</div>
+                                <div class="scheduled-job-schedule">Every hour</div>
+                                <div class="scheduled-job-meta">Last run: 45 minutes ago • Next run: In 15 minutes</div>
+                            </div>
+                            <div class="scheduled-job-actions">
+                                <button class="btn-secondary-small">Edit</button>
+                                <button class="btn-secondary-small">Run Now</button>
+                            </div>
+                        </div>
+
+                        <div class="scheduled-job">
+                            <div class="scheduled-job-icon">⏰</div>
+                            <div class="scheduled-job-info">
+                                <div class="scheduled-job-name">send_digest</div>
+                                <div class="scheduled-job-schedule">Every Monday at 9:00 AM</div>
+                                <div class="scheduled-job-meta">Last run: 6 days ago • Next run: In 1 day</div>
+                            </div>
+                            <div class="scheduled-job-actions">
+                                <button class="btn-secondary-small">Edit</button>
+                                <button class="btn-secondary-small">Run Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job Files -->
+                <div class="card">
+                    <h2>Job Data (TSV Files)</h2>
+                    <div class="file-list">
+                        <div class="file-item">
+                            <div class="file-icon">📄</div>
+                            <div class="file-info">
+                                <div class="file-name">data/jobs/queue.tsv</div>
+                                <div class="file-meta">Job queue • 5 entries</div>
+                            </div>
+                            <button class="btn-secondary-small">View</button>
+                        </div>
+
+                        <div class="file-item">
+                            <div class="file-icon">📄</div>
+                            <div class="file-info">
+                                <div class="file-name">data/jobs/history.tsv</div>
+                                <div class="file-meta">Completed jobs • 1,246 entries</div>
+                            </div>
+                            <button class="btn-secondary-small">View</button>
+                        </div>
+
+                        <div class="file-item">
+                            <div class="file-icon">📄</div>
+                            <div class="file-info">
+                                <div class="file-name">data/jobs/scheduled.tsv</div>
+                                <div class="file-meta">Cron schedule • 3 entries</div>
+                            </div>
+                            <button class="btn-secondary-small">View</button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <aside class="ai-assistant">
+                <div class="ai-header">
+                    <span class="ai-icon">🤖</span>
+                    <span class="ai-title">AI Assistant</span>
+                    <button class="ai-toggle">−</button>
+                </div>
+
+                <div class="ai-content">
+                    <div class="ai-messages">
+                        <div class="ai-message ai-message-assistant">
+                            <div class="message-content">
+                                I can help you create background jobs, schedule tasks, or debug failures. What would you like to do?
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ai-suggestions">
+                        <div class="suggestion-title">Try asking:</div>
+                        <button class="suggestion-btn">"Create a daily backup job"</button>
+                        <button class="suggestion-btn">"Send email after post publish"</button>
+                        <button class="suggestion-btn">"Why did export job fail?"</button>
+                    </div>
+
+                    <div class="ai-input">
+                        <textarea placeholder="Ask AI about jobs..." rows="3"></textarea>
+                        <button class="btn-primary">Send</button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <style>
+        .queue-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+        }
+
+        .queue-stat {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem;
+            background: var(--color-bg);
+            border-radius: 0.5rem;
+        }
+
+        .queue-stat-icon {
+            font-size: 2rem;
+        }
+
+        .queue-stat-value {
+            font-size: 1.875rem;
+            font-weight: 700;
+        }
+
+        .queue-stat-label {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+        }
+
+        .jobs-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .job-item {
+            display: flex;
+            gap: 1.5rem;
+            padding: 1.5rem;
+            background: var(--color-bg);
+            border-radius: 0.5rem;
+            border-left: 3px solid transparent;
+        }
+
+        .job-item.job-running {
+            border-left-color: var(--color-primary);
+        }
+
+        .job-status {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .job-status-icon {
+            font-size: 1.5rem;
+        }
+
+        .job-status-text {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--color-text-muted);
+        }
+
+        .job-info {
+            flex: 1;
+        }
+
+        .job-name {
+            font-weight: 600;
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+            font-family: monospace;
+        }
+
+        .job-meta {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+            margin-bottom: 0.75rem;
+        }
+
+        .job-progress {
+            margin-top: 0.75rem;
+        }
+
+        .progress-bar {
+            height: 0.5rem;
+            background: var(--color-border);
+            border-radius: 0.25rem;
+            overflow: hidden;
+            margin-bottom: 0.5rem;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: var(--color-primary);
+            transition: width 0.3s ease;
+        }
+
+        .progress-text {
+            font-size: 0.75rem;
+            color: var(--color-text-muted);
+        }
+
+        .job-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .job-cell {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+
+        .job-cell-meta {
+            font-size: 0.75rem;
+            color: var(--color-text-muted);
+        }
+
+        .scheduled-jobs {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .scheduled-job {
+            display: flex;
+            gap: 1rem;
+            padding: 1rem;
+            background: var(--color-bg);
+            border-radius: 0.5rem;
+        }
+
+        .scheduled-job-icon {
+            font-size: 1.5rem;
+        }
+
+        .scheduled-job-info {
+            flex: 1;
+        }
+
+        .scheduled-job-name {
+            font-weight: 600;
+            font-family: monospace;
+            margin-bottom: 0.25rem;
+        }
+
+        .scheduled-job-schedule {
+            font-size: 0.875rem;
+            color: var(--color-primary);
+            margin-bottom: 0.25rem;
+        }
+
+        .scheduled-job-meta {
+            font-size: 0.75rem;
+            color: var(--color-text-muted);
+        }
+
+        .scheduled-job-actions {
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .file-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .file-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem;
+            background: var(--color-bg);
+            border: 1px solid var(--color-border);
+            border-radius: 0.5rem;
+        }
+
+        .file-icon {
+            font-size: 1.5rem;
+        }
+
+        .file-info {
+            flex: 1;
+        }
+
+        .file-name {
+            font-weight: 500;
+            font-family: monospace;
+            font-size: 0.875rem;
+        }
+
+        .file-meta {
+            font-size: 0.75rem;
+            color: var(--color-text-muted);
+            margin-top: 0.25rem;
+        }
+    </style>
+</body>
+</html>

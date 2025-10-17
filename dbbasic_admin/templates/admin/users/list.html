@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users - DBBASIC Studio</title>
+    <link rel="stylesheet" href="../../../static/css/admin.css">
+</head>
+<body>
+    <div class="studio-container">
+        <header class="studio-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">DBBASIC Studio</span>
+            </div>
+            <div class="header-actions">
+                <span class="project-name">myblog/</span>
+                <button class="btn-icon" title="Deploy">🚀</button>
+                <button class="btn-icon" title="Settings">⚙️</button>
+            </div>
+        </header>
+
+        <div class="studio-layout">
+            <nav class="sidebar">
+                <a href="../../../index.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Dashboard</span>
+                </a>
+                <a href="../database.html" class="nav-item">
+                    <span class="nav-icon">🗄️</span>
+                    <span class="nav-label">Database</span>
+                </a>
+                <a href="../posts/list.html" class="nav-item">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-label">Posts</span>
+                </a>
+                <a href="list.html" class="nav-item active">
+                    <span class="nav-icon">👥</span>
+                    <span class="nav-label">Users</span>
+                </a>
+                <div class="nav-divider"></div>
+                <a href="../jobs.html" class="nav-item">
+                    <span class="nav-icon">⏰</span>
+                    <span class="nav-label">Jobs</span>
+                </a>
+                <a href="../logs.html" class="nav-item">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Logs</span>
+                </a>
+                <a href="../deploy.html" class="nav-item">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-label">Deploy</span>
+                </a>
+            </nav>
+
+            <main class="main-content">
+                <div class="content-header">
+                    <div>
+                        <h1>Users</h1>
+                        <div class="breadcrumb">Home / Users</div>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn-primary">+ New User</button>
+                    </div>
+                </div>
+
+                <div class="card filters-card">
+                    <div class="filters-row">
+                        <input type="search" placeholder="Search users..." class="search-input">
+                        <select class="filter-select">
+                            <option>All Roles</option>
+                            <option>Admin</option>
+                            <option>Editor</option>
+                            <option>Author</option>
+                        </select>
+                        <select class="filter-select">
+                            <option>All Status</option>
+                            <option>Active</option>
+                            <option>Inactive</option>
+                        </select>
+                        <button class="btn-secondary">Filter</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="table-header">
+                        <h2>All Users (23)</h2>
+                        <div class="table-actions">
+                            <button class="btn-icon" title="Export">⬇️</button>
+                            <button class="btn-icon" title="Bulk Actions">☰</button>
+                        </div>
+                    </div>
+
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th><input type="checkbox"></th>
+                                    <th>User</th>
+                                    <th>Email</th>
+                                    <th>Role</th>
+                                    <th>Posts</th>
+                                    <th>Last Login</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>
+                                        <div class="user-cell">
+                                            <div class="user-avatar">JD</div>
+                                            <span class="user-name">John Doe</span>
+                                        </div>
+                                    </td>
+                                    <td>john@example.com</td>
+                                    <td><span class="badge badge-red">Admin</span></td>
+                                    <td>42</td>
+                                    <td>2 hours ago</td>
+                                    <td><span class="status-dot status-active"></span> Active</td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <button class="btn-icon" title="Edit">✏️</button>
+                                            <button class="btn-icon" title="Delete">🗑️</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>
+                                        <div class="user-cell">
+                                            <div class="user-avatar">JS</div>
+                                            <span class="user-name">Jane Smith</span>
+                                        </div>
+                                    </td>
+                                    <td>jane@example.com</td>
+                                    <td><span class="badge badge-blue">Editor</span></td>
+                                    <td>38</td>
+                                    <td>1 day ago</td>
+                                    <td><span class="status-dot status-active"></span> Active</td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <button class="btn-icon" title="Edit">✏️</button>
+                                            <button class="btn-icon" title="Delete">🗑️</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>
+                                        <div class="user-cell">
+                                            <div class="user-avatar">AJ</div>
+                                            <span class="user-name">Alice Johnson</span>
+                                        </div>
+                                    </td>
+                                    <td>alice@example.com</td>
+                                    <td><span class="badge badge-green">Author</span></td>
+                                    <td>15</td>
+                                    <td>3 days ago</td>
+                                    <td><span class="status-dot status-active"></span> Active</td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <button class="btn-icon" title="Edit">✏️</button>
+                                            <button class="btn-icon" title="Delete">🗑️</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>
+                                        <div class="user-cell">
+                                            <div class="user-avatar">BW</div>
+                                            <span class="user-name">Bob Wilson</span>
+                                        </div>
+                                    </td>
+                                    <td>bob@example.com</td>
+                                    <td><span class="badge badge-green">Author</span></td>
+                                    <td>8</td>
+                                    <td>1 week ago</td>
+                                    <td><span class="status-dot status-inactive"></span> Inactive</td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <button class="btn-icon" title="Edit">✏️</button>
+                                            <button class="btn-icon" title="Delete">🗑️</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="table-footer">
+                        <div class="pagination-info">
+                            Showing 1-4 of 23 users
+                        </div>
+                        <div class="pagination">
+                            <button class="btn-pagination" disabled>← Previous</button>
+                            <button class="btn-pagination active">1</button>
+                            <button class="btn-pagination">2</button>
+                            <button class="btn-pagination">3</button>
+                            <button class="btn-pagination">Next →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card stats-summary">
+                    <h3>Users Overview</h3>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-label">Total Users</div>
+                            <div class="stat-number">23</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">Active</div>
+                            <div class="stat-number">19</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">Admins</div>
+                            <div class="stat-number">2</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">New This Week</div>
+                            <div class="stat-number">3</div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <aside class="ai-assistant">
+                <div class="ai-header">
+                    <span class="ai-icon">🤖</span>
+                    <span class="ai-title">AI Assistant</span>
+                    <button class="ai-toggle">−</button>
+                </div>
+
+                <div class="ai-content">
+                    <div class="ai-messages">
+                        <div class="ai-message ai-message-assistant">
+                            <div class="message-content">
+                                I can help you manage users. What would you like to do?
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ai-suggestions">
+                        <div class="suggestion-title">Try asking:</div>
+                        <button class="suggestion-btn">"Add user roles system"</button>
+                        <button class="suggestion-btn">"Export user list"</button>
+                        <button class="suggestion-btn">"Add avatars to users"</button>
+                    </div>
+
+                    <div class="ai-input">
+                        <textarea placeholder="Ask AI about users..." rows="3"></textarea>
+                        <button class="btn-primary">Send</button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+</body>
+</html>

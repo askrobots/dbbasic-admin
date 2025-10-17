@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics - DBBASIC Studio</title>
+    <link rel="stylesheet" href="../../static/css/admin.css">
+</head>
+<body>
+    <div class="studio-container">
+        <header class="studio-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">DBBASIC Studio</span>
+            </div>
+            <div class="header-actions">
+                <span class="project-name">myblog/</span>
+                <button class="btn-icon" title="Deploy">🚀</button>
+                <button class="btn-icon" title="Settings">⚙️</button>
+            </div>
+        </header>
+
+        <div class="studio-layout">
+            <nav class="sidebar">
+                <a href="../../index.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Dashboard</span>
+                </a>
+                <a href="code.html" class="nav-item">
+                    <span class="nav-icon">💻</span>
+                    <span class="nav-label">Code</span>
+                </a>
+                <a href="database.html" class="nav-item">
+                    <span class="nav-icon">🗄️</span>
+                    <span class="nav-label">Database</span>
+                </a>
+                <a href="posts/list.html" class="nav-item">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-label">Posts</span>
+                </a>
+                <a href="users/list.html" class="nav-item">
+                    <span class="nav-icon">👥</span>
+                    <span class="nav-label">Users</span>
+                </a>
+                <div class="nav-divider"></div>
+                <a href="metrics.html" class="nav-item">
+                    <span class="nav-icon">📈</span>
+                    <span class="nav-label">Metrics</span>
+                </a>
+                <a href="analytics.html" class="nav-item active">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Analytics</span>
+                </a>
+                <a href="jobs.html" class="nav-item">
+                    <span class="nav-icon">⏰</span>
+                    <span class="nav-label">Jobs</span>
+                </a>
+                <a href="logs.html" class="nav-item">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Logs</span>
+                </a>
+                <a href="deploy.html" class="nav-item">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-label">Deploy</span>
+                </a>
+                <a href="settings.html" class="nav-item">
+                    <span class="nav-icon">⚙️</span>
+                    <span class="nav-label">Settings</span>
+                </a>
+            </nav>
+
+            <main class="main-content">
+                <div class="content-header">
+                    <div>
+                        <h1>Web Analytics</h1>
+                        <div class="breadcrumb">Home / Analytics</div>
+                    </div>
+                    <div class="header-actions">
+                        <select class="filter-select">
+                            <option>Today</option>
+                            <option>Yesterday</option>
+                            <option selected>Last 7 Days</option>
+                            <option>Last 30 Days</option>
+                            <option>This Month</option>
+                        </select>
+                        <button class="btn-secondary">⬇️ Export</button>
+                    </div>
+                </div>
+
+                <!-- Key Metrics -->
+                <div class="analytics-grid">
+                    <div class="card analytics-card">
+                        <div class="analytics-icon">👁️</div>
+                        <div class="analytics-content">
+                            <div class="analytics-label">Page Views</div>
+                            <div class="analytics-value">124,567</div>
+                            <div class="analytics-change positive">+12.3% vs last week</div>
+                        </div>
+                    </div>
+
+                    <div class="card analytics-card">
+                        <div class="analytics-icon">👤</div>
+                        <div class="analytics-content">
+                            <div class="analytics-label">Unique Visitors</div>
+                            <div class="analytics-value">8,923</div>
+                            <div class="analytics-change positive">+8.7% vs last week</div>
+                        </div>
+                    </div>
+
+                    <div class="card analytics-card">
+                        <div class="analytics-icon">⏱️</div>
+                        <div class="analytics-content">
+                            <div class="analytics-label">Avg. Session</div>
+                            <div class="analytics-value">3m 42s</div>
+                            <div class="analytics-change negative">-2.1% vs last week</div>
+                        </div>
+                    </div>
+
+                    <div class="card analytics-card">
+                        <div class="analytics-icon">📈</div>
+                        <div class="analytics-content">
+                            <div class="analytics-label">Bounce Rate</div>
+                            <div class="analytics-value">42.3%</div>
+                            <div class="analytics-change positive">-3.2% vs last week</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Traffic Over Time -->
+                <div class="card">
+                    <h2>Traffic Over Time</h2>
+                    <div class="chart-container">
+                        <svg class="analytics-chart" viewBox="0 0 800 250">
+                            <!-- Grid -->
+                            <line x1="0" y1="50" x2="800" y2="50" stroke="#e2e8f0" stroke-width="1"/>
+                            <line x1="0" y1="100" x2="800" y2="100" stroke="#e2e8f0" stroke-width="1"/>
+                            <line x1="0" y1="150" x2="800" y2="150" stroke="#e2e8f0" stroke-width="1"/>
+                            <line x1="0" y1="200" x2="800" y2="200" stroke="#e2e8f0" stroke-width="1"/>
+
+                            <!-- Visitors line -->
+                            <polyline
+                                points="0,200 100,180 200,160 300,140 400,120 500,130 600,110 700,90 800,80"
+                                fill="none"
+                                stroke="#3b82f6"
+                                stroke-width="3"
+                            />
+
+                            <!-- Page views line -->
+                            <polyline
+                                points="0,180 100,160 200,140 300,120 400,100 500,110 600,90 700,70 800,60"
+                                fill="none"
+                                stroke="#10b981"
+                                stroke-width="3"
+                            />
+
+                            <!-- Area fills -->
+                            <polygon
+                                points="0,200 100,180 200,160 300,140 400,120 500,130 600,110 700,90 800,80 800,250 0,250"
+                                fill="rgba(59, 130, 246, 0.1)"
+                            />
+                        </svg>
+                        <div class="chart-labels">
+                            <span>7 days ago</span>
+                            <span>Today</span>
+                        </div>
+                    </div>
+                    <div class="metric-legend">
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: #3b82f6;"></span>
+                            <span>Unique Visitors</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: #10b981;"></span>
+                            <span>Page Views</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Now -->
+                <div class="card live-card">
+                    <div class="live-header">
+                        <h2>🔴 Live Right Now</h2>
+                        <div class="live-count">23 active users</div>
+                    </div>
+
+                    <div class="live-activity">
+                        <div class="live-user">
+                            <div class="live-user-avatar">US</div>
+                            <div class="live-user-info">
+                                <div class="live-user-location">🇺🇸 New York, US</div>
+                                <div class="live-user-page">/blog/getting-started-with-dbbasic</div>
+                            </div>
+                            <div class="live-user-time">2s ago</div>
+                        </div>
+
+                        <div class="live-user">
+                            <div class="live-user-avatar">UK</div>
+                            <div class="live-user-info">
+                                <div class="live-user-location">🇬🇧 London, UK</div>
+                                <div class="live-user-page">/blog/unix-philosophy-web-apps</div>
+                            </div>
+                            <div class="live-user-time">5s ago</div>
+                        </div>
+
+                        <div class="live-user">
+                            <div class="live-user-avatar">DE</div>
+                            <div class="live-user-info">
+                                <div class="live-user-location">🇩🇪 Berlin, Germany</div>
+                                <div class="live-user-page">/</div>
+                            </div>
+                            <div class="live-user-time">12s ago</div>
+                        </div>
+
+                        <div class="live-user">
+                            <div class="live-user-avatar">JP</div>
+                            <div class="live-user-info">
+                                <div class="live-user-location">🇯🇵 Tokyo, Japan</div>
+                                <div class="live-user-page">/blog/tsv-files-database</div>
+                            </div>
+                            <div class="live-user-time">18s ago</div>
+                        </div>
+
+                        <div class="live-user">
+                            <div class="live-user-avatar">CA</div>
+                            <div class="live-user-info">
+                                <div class="live-user-location">🇨🇦 Toronto, Canada</div>
+                                <div class="live-user-page">/about</div>
+                            </div>
+                            <div class="live-user-time">25s ago</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Top Pages -->
+                <div class="card">
+                    <h2>Top Pages</h2>
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Page</th>
+                                    <th>Views</th>
+                                    <th>Unique</th>
+                                    <th>Avg. Time</th>
+                                    <th>Bounce Rate</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="page-cell">
+                                            <div class="page-title">/blog/getting-started-with-dbbasic</div>
+                                            <div class="page-path">Getting Started with DBBASIC</div>
+                                        </div>
+                                    </td>
+                                    <td><strong>12,456</strong></td>
+                                    <td>8,234</td>
+                                    <td>4m 23s</td>
+                                    <td>38.2%</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="page-cell">
+                                            <div class="page-title">/</div>
+                                            <div class="page-path">Home</div>
+                                        </div>
+                                    </td>
+                                    <td><strong>8,923</strong></td>
+                                    <td>7,456</td>
+                                    <td>2m 12s</td>
+                                    <td>52.1%</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="page-cell">
+                                            <div class="page-title">/blog/tsv-files-database</div>
+                                            <div class="page-path">TSV Files as a Database</div>
+                                        </div>
+                                    </td>
+                                    <td><strong>6,234</strong></td>
+                                    <td>4,123</td>
+                                    <td>5m 34s</td>
+                                    <td>34.5%</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="page-cell">
+                                            <div class="page-title">/blog/unix-philosophy-web-apps</div>
+                                            <div class="page-path">Unix Philosophy for Web Apps</div>
+                                        </div>
+                                    </td>
+                                    <td><strong>4,567</strong></td>
+                                    <td>3,234</td>
+                                    <td>6m 12s</td>
+                                    <td>28.3%</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="page-cell">
+                                            <div class="page-title">/about</div>
+                                            <div class="page-path">About</div>
+                                        </div>
+                                    </td>
+                                    <td><strong>2,345</strong></td>
+                                    <td>1,892</td>
+                                    <td>1m 45s</td>
+                                    <td>45.6%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Traffic Sources -->
+                <div class="analytics-row">
+                    <div class="card">
+                        <h2>Traffic Sources</h2>
+                        <div class="sources-chart">
+                            <div class="source-item">
+                                <div class="source-info">
+                                    <span class="source-label">Direct</span>
+                                    <span class="source-value">42.3%</span>
+                                </div>
+                                <div class="source-bar">
+                                    <div class="source-fill" style="width: 42.3%; background: #3b82f6;"></div>
+                                </div>
+                                <div class="source-count">5,245 visits</div>
+                            </div>
+
+                            <div class="source-item">
+                                <div class="source-info">
+                                    <span class="source-label">Organic Search</span>
+                                    <span class="source-value">28.7%</span>
+                                </div>
+                                <div class="source-bar">
+                                    <div class="source-fill" style="width: 28.7%; background: #10b981;"></div>
+                                </div>
+                                <div class="source-count">3,564 visits</div>
+                            </div>
+
+                            <div class="source-item">
+                                <div class="source-info">
+                                    <span class="source-label">Social Media</span>
+                                    <span class="source-value">18.2%</span>
+                                </div>
+                                <div class="source-bar">
+                                    <div class="source-fill" style="width: 18.2%; background: #f59e0b;"></div>
+                                </div>
+                                <div class="source-count">2,256 visits</div>
+                            </div>
+
+                            <div class="source-item">
+                                <div class="source-info">
+                                    <span class="source-label">Referral</span>
+                                    <span class="source-value">10.8%</span>
+                                </div>
+                                <div class="source-bar">
+                                    <div class="source-fill" style="width: 10.8%; background: #8b5cf6;"></div>
+                                </div>
+                                <div class="source-count">1,338 visits</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h2>Top Referrers</h2>
+                        <div class="referrers-list">
+                            <div class="referrer-item">
+                                <div class="referrer-name">news.ycombinator.com</div>
+                                <div class="referrer-count">1,234 visits</div>
+                            </div>
+                            <div class="referrer-item">
+                                <div class="referrer-name">reddit.com/r/programming</div>
+                                <div class="referrer-count">892 visits</div>
+                            </div>
+                            <div class="referrer-item">
+                                <div class="referrer-name">twitter.com</div>
+                                <div class="referrer-count">567 visits</div>
+                            </div>
+                            <div class="referrer-item">
+                                <div class="referrer-name">dev.to</div>
+                                <div class="referrer-count">423 visits</div>
+                            </div>
+                            <div class="referrer-item">
+                                <div class="referrer-name">github.com</div>
+                                <div class="referrer-count">312 visits</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Devices & Browsers -->
+                <div class="analytics-row">
+                    <div class="card">
+                        <h2>Devices</h2>
+                        <div class="device-stats">
+                            <div class="device-item">
+                                <div class="device-icon">💻</div>
+                                <div class="device-info">
+                                    <div class="device-label">Desktop</div>
+                                    <div class="device-percent">62.4%</div>
+                                </div>
+                            </div>
+                            <div class="device-item">
+                                <div class="device-icon">📱</div>
+                                <div class="device-info">
+                                    <div class="device-label">Mobile</div>
+                                    <div class="device-percent">32.1%</div>
+                                </div>
+                            </div>
+                            <div class="device-item">
+                                <div class="device-icon">📲</div>
+                                <div class="device-info">
+                                    <div class="device-label">Tablet</div>
+                                    <div class="device-percent">5.5%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h2>Top Browsers</h2>
+                        <div class="browser-list">
+                            <div class="browser-item">
+                                <span class="browser-name">Chrome</span>
+                                <span class="browser-percent">54.2%</span>
+                            </div>
+                            <div class="browser-item">
+                                <span class="browser-name">Safari</span>
+                                <span class="browser-percent">23.8%</span>
+                            </div>
+                            <div class="browser-item">
+                                <span class="browser-name">Firefox</span>
+                                <span class="browser-percent">12.4%</span>
+                            </div>
+                            <div class="browser-item">
+                                <span class="browser-name">Edge</span>
+                                <span class="browser-percent">7.3%</span>
+                            </div>
+                            <div class="browser-item">
+                                <span class="browser-name">Other</span>
+                                <span class="browser-percent">2.3%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data Source -->
+                <div class="card">
+                    <h2>Analytics Data</h2>
+                    <div class="data-source">
+                        <div class="data-source-icon">📄</div>
+                        <div class="data-source-info">
+                            <div class="data-source-title">data/analytics/pageviews.tsv</div>
+                            <div class="data-source-description">
+                                Privacy-first analytics. No cookies, no tracking across sites. Data collected from server logs:
+                                <code>tail -f /var/log/nginx/access.log | awk ...</code>
+                            </div>
+                            <div class="data-source-meta">
+                                124,567 pageviews • Updated in real-time
+                            </div>
+                        </div>
+                        <button class="btn-secondary-small">View Raw Data</button>
+                    </div>
+                </div>
+            </main>
+
+            <aside class="ai-assistant">
+                <div class="ai-header">
+                    <span class="ai-icon">🤖</span>
+                    <span class="ai-title">AI Assistant</span>
+                    <button class="ai-toggle">−</button>
+                </div>
+
+                <div class="ai-content">
+                    <div class="ai-messages">
+                        <div class="ai-message ai-message-assistant">
+                            <div class="message-content">
+                                I can analyze traffic patterns, suggest content improvements, or help optimize SEO. What would you like to know?
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ai-suggestions">
+                        <div class="suggestion-title">Try asking:</div>
+                        <button class="suggestion-btn">"Why is bounce rate high?"</button>
+                        <button class="suggestion-btn">"Suggest popular topics"</button>
+                        <button class="suggestion-btn">"Improve SEO"</button>
+                    </div>
+
+                    <div class="ai-input">
+                        <textarea placeholder="Ask AI about analytics..." rows="3"></textarea>
+                        <button class="btn-primary">Send</button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <style>
+        .analytics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .analytics-card {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.5rem;
+        }
+
+        .analytics-icon {
+            font-size: 2.5rem;
+        }
+
+        .analytics-label {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+            margin-bottom: 0.5rem;
+        }
+
+        .analytics-value {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        .analytics-change {
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+
+        .analytics-change.positive {
+            color: var(--color-success);
+        }
+
+        .analytics-change.negative {
+            color: var(--color-danger);
+        }
+
+        .analytics-chart {
+            width: 100%;
+            height: 250px;
+        }
+
+        .live-card {
+            border: 2px solid var(--color-primary);
+        }
+
+        .live-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .live-count {
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: var(--color-primary);
+        }
+
+        .live-activity {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .live-user {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem;
+            background: var(--color-bg);
+            border-radius: 0.5rem;
+            animation: fadeIn 0.5s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .live-user-avatar {
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 50%;
+            background: var(--color-primary);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 0.875rem;
+        }
+
+        .live-user-info {
+            flex: 1;
+        }
+
+        .live-user-location {
+            font-weight: 500;
+            margin-bottom: 0.25rem;
+        }
+
+        .live-user-page {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+            font-family: monospace;
+        }
+
+        .live-user-time {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+        }
+
+        .page-cell {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+
+        .page-title {
+            font-family: monospace;
+            font-size: 0.875rem;
+            color: var(--color-primary);
+        }
+
+        .page-path {
+            font-size: 0.75rem;
+            color: var(--color-text-muted);
+        }
+
+        .analytics-row {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .sources-chart {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .source-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .source-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .source-label {
+            font-weight: 500;
+        }
+
+        .source-value {
+            font-weight: 700;
+            color: var(--color-primary);
+        }
+
+        .source-bar {
+            height: 0.5rem;
+            background: var(--color-bg);
+            border-radius: 0.25rem;
+            overflow: hidden;
+        }
+
+        .source-fill {
+            height: 100%;
+            transition: width 0.3s ease;
+        }
+
+        .source-count {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+        }
+
+        .referrers-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .referrer-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem;
+            background: var(--color-bg);
+            border-radius: 0.375rem;
+        }
+
+        .referrer-name {
+            font-family: monospace;
+            font-size: 0.875rem;
+        }
+
+        .referrer-count {
+            font-weight: 500;
+            color: var(--color-text-muted);
+        }
+
+        .device-stats {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .device-item {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.5rem;
+            background: var(--color-bg);
+            border-radius: 0.5rem;
+        }
+
+        .device-icon {
+            font-size: 2.5rem;
+        }
+
+        .device-info {
+            text-align: center;
+        }
+
+        .device-label {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+            margin-bottom: 0.25rem;
+        }
+
+        .device-percent {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .browser-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .browser-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem;
+            background: var(--color-bg);
+            border-radius: 0.375rem;
+        }
+
+        .browser-name {
+            font-weight: 500;
+        }
+
+        .browser-percent {
+            font-weight: 600;
+            color: var(--color-primary);
+        }
+    </style>
+</body>
+</html>

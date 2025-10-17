@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Post - DBBASIC Studio</title>
+    <link rel="stylesheet" href="../../../static/css/admin.css">
+</head>
+<body>
+    <div class="studio-container">
+        <!-- Top Bar -->
+        <header class="studio-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">DBBASIC Studio</span>
+            </div>
+            <div class="header-actions">
+                <span class="project-name">myblog/</span>
+                <button class="btn-icon" title="Deploy">🚀</button>
+                <button class="btn-icon" title="Settings">⚙️</button>
+            </div>
+        </header>
+
+        <!-- Main Layout -->
+        <div class="studio-layout">
+            <!-- Sidebar Navigation -->
+            <nav class="sidebar">
+                <a href="../../../index.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Dashboard</span>
+                </a>
+                <a href="../database.html" class="nav-item">
+                    <span class="nav-icon">🗄️</span>
+                    <span class="nav-label">Database</span>
+                </a>
+                <a href="list.html" class="nav-item active">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-label">Posts</span>
+                </a>
+                <a href="../users/list.html" class="nav-item">
+                    <span class="nav-icon">👥</span>
+                    <span class="nav-label">Users</span>
+                </a>
+                <div class="nav-divider"></div>
+                <a href="../jobs.html" class="nav-item">
+                    <span class="nav-icon">⏰</span>
+                    <span class="nav-label">Jobs</span>
+                </a>
+                <a href="../logs.html" class="nav-item">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Logs</span>
+                </a>
+                <a href="../deploy.html" class="nav-item">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-label">Deploy</span>
+                </a>
+            </nav>
+
+            <!-- Main Content Area -->
+            <main class="main-content">
+                <div class="content-header">
+                    <div>
+                        <h1>Edit Post</h1>
+                        <div class="breadcrumb">Home / Posts / Edit</div>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn-secondary">Preview</button>
+                        <button class="btn-primary">Save</button>
+                    </div>
+                </div>
+
+                <!-- Edit Form -->
+                <div class="editor-layout">
+                    <div class="editor-main">
+                        <div class="card">
+                            <div class="form-group">
+                                <label for="title">Title</label>
+                                <input type="text" id="title" class="form-input" value="Getting Started with DBBASIC" placeholder="Post title...">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="slug">Slug</label>
+                                <input type="text" id="slug" class="form-input" value="getting-started-with-dbbasic" placeholder="post-slug">
+                                <div class="form-hint">URL: /blog/getting-started-with-dbbasic</div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="body">Content</label>
+                                <div class="editor-toolbar">
+                                    <button class="toolbar-btn" title="Bold">B</button>
+                                    <button class="toolbar-btn" title="Italic">I</button>
+                                    <button class="toolbar-btn" title="Link">🔗</button>
+                                    <button class="toolbar-btn" title="Image">🖼️</button>
+                                    <button class="toolbar-btn" title="Code">{'<>'}</button>
+                                    <div class="toolbar-divider"></div>
+                                    <button class="toolbar-btn" title="Preview">👁️</button>
+                                    <button class="toolbar-btn" title="Fullscreen">⛶</button>
+                                </div>
+                                <textarea id="body" class="form-textarea editor-textarea" rows="20">## Welcome to DBBASIC
+
+DBBASIC is a web framework that embraces Unix philosophy. Instead of complex abstractions, it uses:
+
+- **TSV files** for data (grep-able, git-friendly)
+- **Unix primitives** (files, processes, pipes)
+- **Python** for logic (readable, powerful)
+
+### Why TSV Files?
+
+```python
+# Reading data is simple
+posts = tsv.query("posts", where={"published": True})
+
+# No ORM complexity
+# No migrations
+# Just files
+```
+
+### Getting Started
+
+1. Install: `pip install dbbasic`
+2. Create project: `dbbasic new myblog`
+3. Run: `dbbasic serve`
+
+That's it! Your blog is running.
+
+### What Makes It Different?
+
+- **No database server** - TSV files are the database
+- **No Redis** - Unix pipes for IPC
+- **No Docker** - Just systemd
+- **$5/month hosting** - One VPS, many apps
+
+Ready to build something simple?</textarea>
+                            </div>
+                        </div>
+
+                        <!-- Markdown Preview -->
+                        <div class="card preview-card">
+                            <div class="preview-header">
+                                <h3>Preview</h3>
+                                <span class="preview-toggle">Live preview enabled</span>
+                            </div>
+                            <div class="preview-content markdown-content">
+                                <h2>Welcome to DBBASIC</h2>
+                                <p>DBBASIC is a web framework that embraces Unix philosophy. Instead of complex abstractions, it uses:</p>
+                                <ul>
+                                    <li><strong>TSV files</strong> for data (grep-able, git-friendly)</li>
+                                    <li><strong>Unix primitives</strong> (files, processes, pipes)</li>
+                                    <li><strong>Python</strong> for logic (readable, powerful)</li>
+                                </ul>
+                                <h3>Why TSV Files?</h3>
+                                <pre><code class="language-python"># Reading data is simple
+posts = tsv.query("posts", where={"published": True})
+
+# No ORM complexity
+# No migrations
+# Just files</code></pre>
+                                <h3>Getting Started</h3>
+                                <ol>
+                                    <li>Install: <code>pip install dbbasic</code></li>
+                                    <li>Create project: <code>dbbasic new myblog</code></li>
+                                    <li>Run: <code>dbbasic serve</code></li>
+                                </ol>
+                                <p>That's it! Your blog is running.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sidebar Meta -->
+                    <aside class="editor-sidebar">
+                        <!-- Publish Settings -->
+                        <div class="card sidebar-card">
+                            <h3>Publish</h3>
+                            <div class="form-group">
+                                <label for="status">Status</label>
+                                <select id="status" class="form-select">
+                                    <option value="published" selected>Published</option>
+                                    <option value="draft">Draft</option>
+                                    <option value="scheduled">Scheduled</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="published_at">Published At</label>
+                                <input type="datetime-local" id="published_at" class="form-input" value="2025-01-15T10:30">
+                            </div>
+                            <div class="card-actions">
+                                <button class="btn-danger-outline">Delete</button>
+                                <button class="btn-primary">Update</button>
+                            </div>
+                        </div>
+
+                        <!-- Category & Tags -->
+                        <div class="card sidebar-card">
+                            <h3>Category</h3>
+                            <div class="form-group">
+                                <select class="form-select">
+                                    <option value="">Select category...</option>
+                                    <option value="tutorials" selected>Tutorials</option>
+                                    <option value="news">News</option>
+                                    <option value="guides">Guides</option>
+                                </select>
+                            </div>
+
+                            <h3>Tags</h3>
+                            <div class="tag-list">
+                                <span class="tag">python <button>×</button></span>
+                                <span class="tag">web-development <button>×</button></span>
+                                <span class="tag">unix <button>×</button></span>
+                            </div>
+                            <input type="text" class="form-input" placeholder="Add tag...">
+                        </div>
+
+                        <!-- Featured Image -->
+                        <div class="card sidebar-card">
+                            <h3>Featured Image</h3>
+                            <div class="image-upload">
+                                <div class="image-preview">
+                                    <img src="https://placehold.co/300x200?text=Featured+Image" alt="Featured">
+                                </div>
+                                <button class="btn-secondary-small">Change Image</button>
+                                <button class="btn-danger-outline-small">Remove</button>
+                            </div>
+                        </div>
+
+                        <!-- SEO -->
+                        <div class="card sidebar-card">
+                            <h3>SEO</h3>
+                            <div class="form-group">
+                                <label for="meta_title">Meta Title</label>
+                                <input type="text" id="meta_title" class="form-input" value="Getting Started with DBBASIC">
+                                <div class="char-count">45 / 60 characters</div>
+                            </div>
+                            <div class="form-group">
+                                <label for="meta_description">Meta Description</label>
+                                <textarea id="meta_description" class="form-textarea" rows="3">Learn how to build web apps with DBBASIC, the Unix-native web framework.</textarea>
+                                <div class="char-count">78 / 160 characters</div>
+                            </div>
+                        </div>
+
+                        <!-- Stats -->
+                        <div class="card sidebar-card">
+                            <h3>Stats</h3>
+                            <div class="stats-list">
+                                <div class="stat-row">
+                                    <span class="stat-label">Views</span>
+                                    <span class="stat-value">1,234</span>
+                                </div>
+                                <div class="stat-row">
+                                    <span class="stat-label">Comments</span>
+                                    <span class="stat-value">23</span>
+                                </div>
+                                <div class="stat-row">
+                                    <span class="stat-label">Word Count</span>
+                                    <span class="stat-value">342</span>
+                                </div>
+                                <div class="stat-row">
+                                    <span class="stat-label">Reading Time</span>
+                                    <span class="stat-value">2 min</span>
+                                </div>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </main>
+
+            <!-- AI Assistant Sidebar -->
+            <aside class="ai-assistant">
+                <div class="ai-header">
+                    <span class="ai-icon">🤖</span>
+                    <span class="ai-title">AI Assistant</span>
+                    <button class="ai-toggle">−</button>
+                </div>
+
+                <div class="ai-content">
+                    <div class="ai-messages">
+                        <div class="ai-message ai-message-assistant">
+                            <div class="message-content">
+                                I can help you write, edit, or enhance this post. What would you like to do?
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ai-suggestions">
+                        <div class="suggestion-title">Try asking:</div>
+                        <button class="suggestion-btn">"Make it more concise"</button>
+                        <button class="suggestion-btn">"Add code examples"</button>
+                        <button class="suggestion-btn">"Generate SEO meta"</button>
+                    </div>
+
+                    <div class="ai-input">
+                        <textarea placeholder="Ask AI to edit this post..." rows="3"></textarea>
+                        <button class="btn-primary">Send</button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+</body>
+</html>

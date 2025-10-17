@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Database - DBBASIC Studio</title>
+    <link rel="stylesheet" href="../../static/css/admin.css">
+</head>
+<body>
+    <div class="studio-container">
+        <header class="studio-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">DBBASIC Studio</span>
+            </div>
+            <div class="header-actions">
+                <span class="project-name">myblog/</span>
+                <button class="btn-icon" title="Deploy">🚀</button>
+                <button class="btn-icon" title="Settings">⚙️</button>
+            </div>
+        </header>
+
+        <div class="studio-layout">
+            <nav class="sidebar">
+                <a href="../../index.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Dashboard</span>
+                </a>
+                <a href="database.html" class="nav-item active">
+                    <span class="nav-icon">🗄️</span>
+                    <span class="nav-label">Database</span>
+                </a>
+                <a href="posts/list.html" class="nav-item">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-label">Posts</span>
+                </a>
+                <a href="users/list.html" class="nav-item">
+                    <span class="nav-icon">👥</span>
+                    <span class="nav-label">Users</span>
+                </a>
+                <div class="nav-divider"></div>
+                <a href="jobs.html" class="nav-item">
+                    <span class="nav-icon">⏰</span>
+                    <span class="nav-label">Jobs</span>
+                </a>
+                <a href="logs.html" class="nav-item">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Logs</span>
+                </a>
+                <a href="deploy.html" class="nav-item">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-label">Deploy</span>
+                </a>
+            </nav>
+
+            <main class="main-content">
+                <div class="content-header">
+                    <div>
+                        <h1>Database</h1>
+                        <div class="breadcrumb">Home / Database</div>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn-primary">+ New Table</button>
+                    </div>
+                </div>
+
+                <!-- Database Overview -->
+                <div class="card">
+                    <h2>Tables</h2>
+                    <div class="db-tables-grid">
+                        <div class="db-table-card">
+                            <div class="db-table-header">
+                                <div class="db-table-icon">📝</div>
+                                <div class="db-table-info">
+                                    <h3>posts.tsv</h3>
+                                    <div class="db-table-meta">145 rows • 12.4 KB</div>
+                                </div>
+                                <button class="btn-icon">⋮</button>
+                            </div>
+                            <div class="db-table-columns">
+                                <div class="column-tag">id</div>
+                                <div class="column-tag">title</div>
+                                <div class="column-tag">body</div>
+                                <div class="column-tag">author_id</div>
+                                <div class="column-tag">+3 more</div>
+                            </div>
+                            <div class="db-table-actions">
+                                <a href="#" class="btn-secondary-small">View Data</a>
+                                <button class="btn-secondary-small">Schema</button>
+                            </div>
+                        </div>
+
+                        <div class="db-table-card">
+                            <div class="db-table-header">
+                                <div class="db-table-icon">👥</div>
+                                <div class="db-table-info">
+                                    <h3>users.tsv</h3>
+                                    <div class="db-table-meta">23 rows • 2.1 KB</div>
+                                </div>
+                                <button class="btn-icon">⋮</button>
+                            </div>
+                            <div class="db-table-columns">
+                                <div class="column-tag">id</div>
+                                <div class="column-tag">email</div>
+                                <div class="column-tag">name</div>
+                                <div class="column-tag">role</div>
+                                <div class="column-tag">+2 more</div>
+                            </div>
+                            <div class="db-table-actions">
+                                <a href="#" class="btn-secondary-small">View Data</a>
+                                <button class="btn-secondary-small">Schema</button>
+                            </div>
+                        </div>
+
+                        <div class="db-table-card">
+                            <div class="db-table-header">
+                                <div class="db-table-icon">💬</div>
+                                <div class="db-table-info">
+                                    <h3>comments.tsv</h3>
+                                    <div class="db-table-meta">892 rows • 45.2 KB</div>
+                                </div>
+                                <button class="btn-icon">⋮</button>
+                            </div>
+                            <div class="db-table-columns">
+                                <div class="column-tag">id</div>
+                                <div class="column-tag">post_id</div>
+                                <div class="column-tag">author</div>
+                                <div class="column-tag">body</div>
+                                <div class="column-tag">+1 more</div>
+                            </div>
+                            <div class="db-table-actions">
+                                <a href="#" class="btn-secondary-small">View Data</a>
+                                <button class="btn-secondary-small">Schema</button>
+                            </div>
+                        </div>
+
+                        <div class="db-table-card">
+                            <div class="db-table-header">
+                                <div class="db-table-icon">🖼️</div>
+                                <div class="db-table-info">
+                                    <h3>uploads.tsv</h3>
+                                    <div class="db-table-meta">67 rows • 3.8 KB</div>
+                                </div>
+                                <button class="btn-icon">⋮</button>
+                            </div>
+                            <div class="db-table-columns">
+                                <div class="column-tag">id</div>
+                                <div class="column-tag">filename</div>
+                                <div class="column-tag">path</div>
+                                <div class="column-tag">size</div>
+                            </div>
+                            <div class="db-table-actions">
+                                <a href="#" class="btn-secondary-small">View Data</a>
+                                <button class="btn-secondary-small">Schema</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Query Interface -->
+                <div class="card">
+                    <h2>Query Data</h2>
+                    <div class="query-builder">
+                        <div class="query-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Table</label>
+                                    <select class="form-select">
+                                        <option>posts</option>
+                                        <option>users</option>
+                                        <option>comments</option>
+                                        <option>uploads</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Columns</label>
+                                    <input type="text" class="form-input" placeholder="* (all)" value="title, author_id, created_at">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Where</label>
+                                    <input type="text" class="form-input" placeholder="e.g., published = true">
+                                </div>
+                                <div class="form-group">
+                                    <label>Limit</label>
+                                    <input type="number" class="form-input" value="10">
+                                </div>
+                            </div>
+                            <div class="form-actions">
+                                <button class="btn-secondary">Clear</button>
+                                <button class="btn-primary">Run Query</button>
+                            </div>
+                        </div>
+
+                        <!-- Raw Command Preview -->
+                        <div class="query-preview">
+                            <div class="query-preview-header">
+                                <span>Command:</span>
+                                <button class="btn-icon-small">📋 Copy</button>
+                            </div>
+                            <pre><code>$ grep -E "^[^\t]*\t.*\ttrue\t" data/posts.tsv | head -10 | cut -f1,2,7</code></pre>
+                        </div>
+                    </div>
+
+                    <!-- Results -->
+                    <div class="query-results">
+                        <div class="results-header">
+                            <span>Results (10 rows)</span>
+                            <button class="btn-secondary-small">Export CSV</button>
+                        </div>
+                        <div class="table-container">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>title</th>
+                                        <th>author_id</th>
+                                        <th>created_at</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Getting Started with DBBASIC</td>
+                                        <td>1</td>
+                                        <td>2025-01-15 10:30:00</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Building a Blog in 5 Minutes</td>
+                                        <td>2</td>
+                                        <td>2025-01-14 14:20:00</td>
+                                    </tr>
+                                    <tr>
+                                        <td>TSV Files as a Database</td>
+                                        <td>3</td>
+                                        <td>2025-01-13 09:15:00</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Database Stats -->
+                <div class="card">
+                    <h2>Storage</h2>
+                    <div class="storage-stats">
+                        <div class="storage-bar">
+                            <div class="storage-fill" style="width: 14.2%"></div>
+                        </div>
+                        <div class="storage-info">
+                            <span>142 MB used of 1 GB</span>
+                            <span>85.8% free</span>
+                        </div>
+                    </div>
+
+                    <div class="storage-breakdown">
+                        <div class="storage-item">
+                            <span class="storage-label">📝 Posts data</span>
+                            <span class="storage-value">12.4 KB</span>
+                        </div>
+                        <div class="storage-item">
+                            <span class="storage-label">👥 Users data</span>
+                            <span class="storage-value">2.1 KB</span>
+                        </div>
+                        <div class="storage-item">
+                            <span class="storage-label">💬 Comments data</span>
+                            <span class="storage-value">45.2 KB</span>
+                        </div>
+                        <div class="storage-item">
+                            <span class="storage-label">🖼️ Uploads</span>
+                            <span class="storage-value">138 MB</span>
+                        </div>
+                        <div class="storage-item">
+                            <span class="storage-label">📋 Logs</span>
+                            <span class="storage-value">4.2 MB</span>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <aside class="ai-assistant">
+                <div class="ai-header">
+                    <span class="ai-icon">🤖</span>
+                    <span class="ai-title">AI Assistant</span>
+                    <button class="ai-toggle">−</button>
+                </div>
+
+                <div class="ai-content">
+                    <div class="ai-messages">
+                        <div class="ai-message ai-message-assistant">
+                            <div class="message-content">
+                                I can help you manage your database. Try asking me to create tables, add columns, or query data.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ai-suggestions">
+                        <div class="suggestion-title">Try asking:</div>
+                        <button class="suggestion-btn">"Create a tags table"</button>
+                        <button class="suggestion-btn">"Add slug column to posts"</button>
+                        <button class="suggestion-btn">"Show all posts from last week"</button>
+                    </div>
+
+                    <div class="ai-input">
+                        <textarea placeholder="Ask AI about your database..." rows="3"></textarea>
+                        <button class="btn-primary">Send</button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+</body>
+</html>

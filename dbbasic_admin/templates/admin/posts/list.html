@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posts - DBBASIC Studio</title>
+    <link rel="stylesheet" href="../../../static/css/admin.css">
+</head>
+<body>
+    <div class="studio-container">
+        <!-- Top Bar -->
+        <header class="studio-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">DBBASIC Studio</span>
+            </div>
+            <div class="header-actions">
+                <span class="project-name">myblog/</span>
+                <button class="btn-icon" title="Deploy">🚀</button>
+                <button class="btn-icon" title="Settings">⚙️</button>
+            </div>
+        </header>
+
+        <!-- Main Layout -->
+        <div class="studio-layout">
+            <!-- Sidebar Navigation -->
+            <nav class="sidebar">
+                <a href="../../../index.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Dashboard</span>
+                </a>
+                <a href="../database.html" class="nav-item">
+                    <span class="nav-icon">🗄️</span>
+                    <span class="nav-label">Database</span>
+                </a>
+                <a href="list.html" class="nav-item active">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-label">Posts</span>
+                </a>
+                <a href="../users/list.html" class="nav-item">
+                    <span class="nav-icon">👥</span>
+                    <span class="nav-label">Users</span>
+                </a>
+                <div class="nav-divider"></div>
+                <a href="../jobs.html" class="nav-item">
+                    <span class="nav-icon">⏰</span>
+                    <span class="nav-label">Jobs</span>
+                </a>
+                <a href="../logs.html" class="nav-item">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Logs</span>
+                </a>
+                <a href="../deploy.html" class="nav-item">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-label">Deploy</span>
+                </a>
+            </nav>
+
+            <!-- Main Content Area -->
+            <main class="main-content">
+                <div class="content-header">
+                    <div>
+                        <h1>Posts</h1>
+                        <div class="breadcrumb">Home / Posts</div>
+                    </div>
+                    <div class="header-actions">
+                        <a href="new.html" class="btn-primary">+ New Post</a>
+                    </div>
+                </div>
+
+                <!-- Filters & Search -->
+                <div class="card filters-card">
+                    <div class="filters-row">
+                        <input type="search" placeholder="Search posts..." class="search-input">
+                        <select class="filter-select">
+                            <option>All Status</option>
+                            <option>Published</option>
+                            <option>Draft</option>
+                        </select>
+                        <select class="filter-select">
+                            <option>All Categories</option>
+                            <option>Tutorials</option>
+                            <option>News</option>
+                            <option>Guides</option>
+                        </select>
+                        <button class="btn-secondary">Filter</button>
+                    </div>
+                </div>
+
+                <!-- Posts Table -->
+                <div class="card">
+                    <div class="table-header">
+                        <h2>All Posts (145)</h2>
+                        <div class="table-actions">
+                            <button class="btn-icon" title="Export">⬇️</button>
+                            <button class="btn-icon" title="Bulk Actions">☰</button>
+                        </div>
+                    </div>
+
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th><input type="checkbox"></th>
+                                    <th>Title</th>
+                                    <th>Author</th>
+                                    <th>Category</th>
+                                    <th>Status</th>
+                                    <th>Views</th>
+                                    <th>Created</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>
+                                        <a href="edit.html" class="table-link">Getting Started with DBBASIC</a>
+                                    </td>
+                                    <td>John Doe</td>
+                                    <td><span class="badge badge-blue">Tutorials</span></td>
+                                    <td><span class="badge badge-green">Published</span></td>
+                                    <td>1,234</td>
+                                    <td>2 hours ago</td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <a href="edit.html" class="btn-icon" title="Edit">✏️</a>
+                                            <button class="btn-icon" title="Delete">🗑️</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>
+                                        <a href="edit.html" class="table-link">Building a Blog in 5 Minutes</a>
+                                    </td>
+                                    <td>Jane Smith</td>
+                                    <td><span class="badge badge-blue">Tutorials</span></td>
+                                    <td><span class="badge badge-green">Published</span></td>
+                                    <td>892</td>
+                                    <td>1 day ago</td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <a href="edit.html" class="btn-icon" title="Edit">✏️</a>
+                                            <button class="btn-icon" title="Delete">🗑️</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>
+                                        <a href="edit.html" class="table-link">Unix Philosophy for Web Apps</a>
+                                    </td>
+                                    <td>John Doe</td>
+                                    <td><span class="badge badge-purple">Guides</span></td>
+                                    <td><span class="badge badge-yellow">Draft</span></td>
+                                    <td>0</td>
+                                    <td>2 days ago</td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <a href="edit.html" class="btn-icon" title="Edit">✏️</a>
+                                            <button class="btn-icon" title="Delete">🗑️</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>
+                                        <a href="edit.html" class="table-link">TSV Files as a Database</a>
+                                    </td>
+                                    <td>Alice Johnson</td>
+                                    <td><span class="badge badge-green">News</span></td>
+                                    <td><span class="badge badge-green">Published</span></td>
+                                    <td>2,145</td>
+                                    <td>3 days ago</td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <a href="edit.html" class="btn-icon" title="Edit">✏️</a>
+                                            <button class="btn-icon" title="Delete">🗑️</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>
+                                        <a href="edit.html" class="table-link">Why Rails Generators Aren't Enough</a>
+                                    </td>
+                                    <td>John Doe</td>
+                                    <td><span class="badge badge-purple">Guides</span></td>
+                                    <td><span class="badge badge-green">Published</span></td>
+                                    <td>3,421</td>
+                                    <td>5 days ago</td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <a href="edit.html" class="btn-icon" title="Edit">✏️</a>
+                                            <button class="btn-icon" title="Delete">🗑️</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="table-footer">
+                        <div class="pagination-info">
+                            Showing 1-5 of 145 posts
+                        </div>
+                        <div class="pagination">
+                            <button class="btn-pagination" disabled>← Previous</button>
+                            <button class="btn-pagination active">1</button>
+                            <button class="btn-pagination">2</button>
+                            <button class="btn-pagination">3</button>
+                            <button class="btn-pagination">...</button>
+                            <button class="btn-pagination">29</button>
+                            <button class="btn-pagination">Next →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="card stats-summary">
+                    <h3>Posts Overview</h3>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-label">Published</div>
+                            <div class="stat-number">132</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">Drafts</div>
+                            <div class="stat-number">13</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">Total Views</div>
+                            <div class="stat-number">124.5K</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">Avg. Views</div>
+                            <div class="stat-number">859</div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <!-- AI Assistant Sidebar -->
+            <aside class="ai-assistant">
+                <div class="ai-header">
+                    <span class="ai-icon">🤖</span>
+                    <span class="ai-title">AI Assistant</span>
+                    <button class="ai-toggle">−</button>
+                </div>
+
+                <div class="ai-content">
+                    <div class="ai-messages">
+                        <div class="ai-message ai-message-assistant">
+                            <div class="message-content">
+                                I can help you with posts. Try asking me to add features, modify the table, or generate content.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ai-suggestions">
+                        <div class="suggestion-title">Try asking:</div>
+                        <button class="suggestion-btn">"Add image uploads"</button>
+                        <button class="suggestion-btn">"Add tags to posts"</button>
+                        <button class="suggestion-btn">"Export to markdown"</button>
+                    </div>
+
+                    <div class="ai-input">
+                        <textarea placeholder="Ask AI to modify posts..." rows="3"></textarea>
+                        <button class="btn-primary">Send</button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+</body>
+</html>

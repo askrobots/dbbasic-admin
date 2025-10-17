@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code - DBBASIC Studio</title>
+    <link rel="stylesheet" href="../../static/css/admin.css">
+</head>
+<body>
+    <div class="studio-container">
+        <header class="studio-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">DBBASIC Studio</span>
+            </div>
+            <div class="header-actions">
+                <span class="project-name">myblog/</span>
+                <button class="btn-icon" title="Deploy">🚀</button>
+                <button class="btn-icon" title="Settings">⚙️</button>
+            </div>
+        </header>
+
+        <div class="studio-layout">
+            <nav class="sidebar">
+                <a href="../../index.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Dashboard</span>
+                </a>
+                <a href="code.html" class="nav-item active">
+                    <span class="nav-icon">💻</span>
+                    <span class="nav-label">Code</span>
+                </a>
+                <a href="database.html" class="nav-item">
+                    <span class="nav-icon">🗄️</span>
+                    <span class="nav-label">Database</span>
+                </a>
+                <a href="posts/list.html" class="nav-item">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-label">Posts</span>
+                </a>
+                <a href="users/list.html" class="nav-item">
+                    <span class="nav-icon">👥</span>
+                    <span class="nav-label">Users</span>
+                </a>
+                <div class="nav-divider"></div>
+                <a href="jobs.html" class="nav-item">
+                    <span class="nav-icon">⏰</span>
+                    <span class="nav-label">Jobs</span>
+                </a>
+                <a href="logs.html" class="nav-item">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Logs</span>
+                </a>
+                <a href="deploy.html" class="nav-item">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-label">Deploy</span>
+                </a>
+            </nav>
+
+            <main class="main-content code-main">
+                <div class="content-header">
+                    <div>
+                        <h1>Code & Files</h1>
+                        <div class="breadcrumb">Home / Code</div>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn-secondary">🔍 Search Files</button>
+                        <button class="btn-primary">+ New File</button>
+                    </div>
+                </div>
+
+                <div class="code-layout">
+                    <!-- File Tree -->
+                    <div class="file-tree">
+                        <div class="file-tree-header">
+                            <h3>Project Files</h3>
+                            <button class="btn-icon" title="Collapse All">⊟</button>
+                        </div>
+
+                        <div class="tree-container">
+                            <div class="tree-folder expanded">
+                                <div class="tree-item folder-item">
+                                    <span class="tree-icon">📁</span>
+                                    <span class="tree-label">routes/</span>
+                                </div>
+                                <div class="tree-children">
+                                    <div class="tree-folder expanded">
+                                        <div class="tree-item folder-item">
+                                            <span class="tree-icon">📁</span>
+                                            <span class="tree-label">admin/</span>
+                                        </div>
+                                        <div class="tree-children">
+                                            <div class="tree-item file-item active">
+                                                <span class="tree-icon">🐍</span>
+                                                <span class="tree-label">posts.py</span>
+                                            </div>
+                                            <div class="tree-item file-item">
+                                                <span class="tree-icon">🐍</span>
+                                                <span class="tree-label">users.py</span>
+                                            </div>
+                                            <div class="tree-item file-item">
+                                                <span class="tree-icon">🐍</span>
+                                                <span class="tree-label">upload.py</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="tree-item file-item">
+                                        <span class="tree-icon">🐍</span>
+                                        <span class="tree-label">api.py</span>
+                                    </div>
+                                    <div class="tree-item file-item">
+                                        <span class="tree-icon">🐍</span>
+                                        <span class="tree-label">main.py</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="tree-folder expanded">
+                                <div class="tree-item folder-item">
+                                    <span class="tree-icon">📁</span>
+                                    <span class="tree-label">templates/</span>
+                                </div>
+                                <div class="tree-children">
+                                    <div class="tree-folder">
+                                        <div class="tree-item folder-item">
+                                            <span class="tree-icon">📁</span>
+                                            <span class="tree-label">admin/</span>
+                                        </div>
+                                    </div>
+                                    <div class="tree-folder">
+                                        <div class="tree-item folder-item">
+                                            <span class="tree-icon">📁</span>
+                                            <span class="tree-label">blog/</span>
+                                        </div>
+                                    </div>
+                                    <div class="tree-item file-item">
+                                        <span class="tree-icon">📄</span>
+                                        <span class="tree-label">base.html</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="tree-folder">
+                                <div class="tree-item folder-item">
+                                    <span class="tree-icon">📁</span>
+                                    <span class="tree-label">data/</span>
+                                </div>
+                                <div class="tree-children">
+                                    <div class="tree-item file-item">
+                                        <span class="tree-icon">📊</span>
+                                        <span class="tree-label">posts.tsv</span>
+                                    </div>
+                                    <div class="tree-item file-item">
+                                        <span class="tree-icon">📊</span>
+                                        <span class="tree-label">users.tsv</span>
+                                    </div>
+                                    <div class="tree-item file-item">
+                                        <span class="tree-icon">📊</span>
+                                        <span class="tree-label">comments.tsv</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="tree-folder">
+                                <div class="tree-item folder-item">
+                                    <span class="tree-icon">📁</span>
+                                    <span class="tree-label">static/</span>
+                                </div>
+                            </div>
+
+                            <div class="tree-folder">
+                                <div class="tree-item folder-item">
+                                    <span class="tree-icon">📁</span>
+                                    <span class="tree-label">jobs/</span>
+                                </div>
+                            </div>
+
+                            <div class="tree-item file-item">
+                                <span class="tree-icon">⚙️</span>
+                                <span class="tree-label">config.py</span>
+                            </div>
+
+                            <div class="tree-item file-item">
+                                <span class="tree-icon">📄</span>
+                                <span class="tree-label">requirements.txt</span>
+                            </div>
+
+                            <div class="tree-item file-item">
+                                <span class="tree-icon">📄</span>
+                                <span class="tree-label">README.md</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Code Editor -->
+                    <div class="code-editor">
+                        <div class="editor-tabs">
+                            <div class="editor-tab active">
+                                <span class="tab-icon">🐍</span>
+                                <span class="tab-label">routes/admin/posts.py</span>
+                                <button class="tab-close">×</button>
+                            </div>
+                            <div class="editor-tab">
+                                <span class="tab-icon">🐍</span>
+                                <span class="tab-label">routes/main.py</span>
+                                <button class="tab-close">×</button>
+                            </div>
+                        </div>
+
+                        <div class="editor-content">
+                            <div class="editor-toolbar">
+                                <div class="editor-path">
+                                    routes/admin/posts.py
+                                </div>
+                                <div class="editor-actions">
+                                    <button class="btn-icon-small" title="Format Code">✨</button>
+                                    <button class="btn-icon-small" title="Find">🔍</button>
+                                    <button class="btn-icon-small" title="Run">▶️</button>
+                                    <button class="btn-primary-small">Save</button>
+                                </div>
+                            </div>
+
+                            <div class="code-view">
+                                <div class="line-numbers">
+                                    <div class="line-number">1</div>
+                                    <div class="line-number">2</div>
+                                    <div class="line-number">3</div>
+                                    <div class="line-number">4</div>
+                                    <div class="line-number">5</div>
+                                    <div class="line-number">6</div>
+                                    <div class="line-number">7</div>
+                                    <div class="line-number">8</div>
+                                    <div class="line-number">9</div>
+                                    <div class="line-number">10</div>
+                                    <div class="line-number">11</div>
+                                    <div class="line-number">12</div>
+                                    <div class="line-number">13</div>
+                                    <div class="line-number">14</div>
+                                    <div class="line-number">15</div>
+                                    <div class="line-number">16</div>
+                                    <div class="line-number">17</div>
+                                    <div class="line-number">18</div>
+                                    <div class="line-number">19</div>
+                                    <div class="line-number">20</div>
+                                    <div class="line-number">21</div>
+                                    <div class="line-number">22</div>
+                                    <div class="line-number">23</div>
+                                    <div class="line-number">24</div>
+                                    <div class="line-number">25</div>
+                                    <div class="line-number">26</div>
+                                    <div class="line-number">27</div>
+                                    <div class="line-number">28</div>
+                                    <div class="line-number">29</div>
+                                    <div class="line-number">30</div>
+                                </div>
+
+                                <pre class="code-content"><code><span class="keyword">from</span> dbbasic <span class="keyword">import</span> router, tsv, render
+<span class="keyword">from</span> datetime <span class="keyword">import</span> datetime
+
+<span class="comment"># Posts Admin Routes</span>
+<span class="comment"># AI-generated admin interface for posts management</span>
+
+<span class="decorator">@router.get</span>(<span class="string">"/admin/posts"</span>)
+<span class="keyword">def</span> <span class="function">list_posts</span>():
+    <span class="string">"""List all posts with pagination"""</span>
+    posts = tsv.<span class="function">query</span>(
+        <span class="string">"posts"</span>,
+        order_by=<span class="string">"created_at DESC"</span>,
+        limit=<span class="number">50</span>
+    )
+    <span class="keyword">return</span> <span class="function">render</span>(<span class="string">"admin/posts/list.html"</span>, posts=posts)
+
+
+<span class="decorator">@router.get</span>(<span class="string">"/admin/posts/:id"</span>)
+<span class="keyword">def</span> <span class="function">edit_post</span>(id: <span class="type">str</span>):
+    <span class="string">"""Edit a single post"""</span>
+    post = tsv.<span class="function">get</span>(<span class="string">"posts"</span>, id)
+    <span class="keyword">return</span> <span class="function">render</span>(<span class="string">"admin/posts/edit.html"</span>, post=post)
+
+
+<span class="decorator">@router.post</span>(<span class="string">"/admin/posts/:id"</span>)
+<span class="keyword">def</span> <span class="function">update_post</span>(id: <span class="type">str</span>, form: <span class="type">dict</span>):
+    <span class="string">"""Update post data"""</span>
+    tsv.<span class="function">update</span>(<span class="string">"posts"</span>, id, form)
+    <span class="keyword">return</span> <span class="function">redirect</span>(<span class="string">"/admin/posts"</span>)</code></pre>
+                            </div>
+                        </div>
+
+                        <!-- File Info Panel -->
+                        <div class="file-info-panel">
+                            <div class="info-section">
+                                <h4>File Info</h4>
+                                <div class="info-grid">
+                                    <div class="info-item">
+                                        <span class="info-label">Type</span>
+                                        <span class="info-value">Python</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Size</span>
+                                        <span class="info-value">1.2 KB</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Lines</span>
+                                        <span class="info-value">30</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <span class="info-label">Modified</span>
+                                        <span class="info-value">2h ago</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="info-section">
+                                <h4>Git Status</h4>
+                                <div class="git-status-badge modified">
+                                    <span class="status-icon">M</span>
+                                    <span>Modified</span>
+                                </div>
+                                <div class="git-info">
+                                    <div>Last commit: 2 hours ago</div>
+                                    <div>By: John Doe</div>
+                                </div>
+                            </div>
+
+                            <div class="info-section">
+                                <h4>AI Analysis</h4>
+                                <div class="ai-insights">
+                                    <div class="insight-item">
+                                        <span class="insight-icon">✓</span>
+                                        <span>Clean code structure</span>
+                                    </div>
+                                    <div class="insight-item">
+                                        <span class="insight-icon">✓</span>
+                                        <span>Good documentation</span>
+                                    </div>
+                                    <div class="insight-item warning">
+                                        <span class="insight-icon">⚠</span>
+                                        <span>Consider error handling</span>
+                                    </div>
+                                </div>
+                                <button class="btn-secondary-small">Ask AI to Improve</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="card">
+                    <h2>Quick Actions</h2>
+                    <div class="action-grid">
+                        <button class="action-btn">
+                            <span class="action-icon">🔍</span>
+                            <span>Search in Files</span>
+                        </button>
+                        <button class="action-btn">
+                            <span class="action-icon">📝</span>
+                            <span>Create Route</span>
+                        </button>
+                        <button class="action-btn">
+                            <span class="action-icon">🎨</span>
+                            <span>Create Template</span>
+                        </button>
+                        <button class="action-btn">
+                            <span class="action-icon">🔧</span>
+                            <span>Run Tests</span>
+                        </button>
+                    </div>
+                </div>
+            </main>
+
+            <aside class="ai-assistant">
+                <div class="ai-header">
+                    <span class="ai-icon">🤖</span>
+                    <span class="ai-title">AI Assistant</span>
+                    <button class="ai-toggle">−</button>
+                </div>
+
+                <div class="ai-content">
+                    <div class="ai-messages">
+                        <div class="ai-message ai-message-assistant">
+                            <div class="message-content">
+                                I can help you write code, refactor, add features, or explain what this file does. What would you like?
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ai-suggestions">
+                        <div class="suggestion-title">Try asking:</div>
+                        <button class="suggestion-btn">"Add error handling"</button>
+                        <button class="suggestion-btn">"Add pagination"</button>
+                        <button class="suggestion-btn">"Explain this code"</button>
+                        <button class="suggestion-btn">"Add input validation"</button>
+                    </div>
+
+                    <div class="ai-input">
+                        <textarea placeholder="Ask AI about this code..." rows="3"></textarea>
+                        <button class="btn-primary">Send</button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <style>
+        .code-main {
+            padding: 0;
+        }
+
+        .code-main .content-header {
+            padding: 2rem;
+            padding-bottom: 1rem;
+        }
+
+        .code-layout {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            height: calc(100vh - 180px);
+        }
+
+        .file-tree {
+            border-right: 1px solid var(--color-border);
+            background: var(--color-surface);
+            overflow-y: auto;
+        }
+
+        .file-tree-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem;
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .file-tree-header h3 {
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .tree-container {
+            padding: 0.5rem;
+        }
+
+        .tree-folder {
+            margin-bottom: 0.25rem;
+        }
+
+        .tree-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.375rem 0.5rem;
+            cursor: pointer;
+            border-radius: 0.25rem;
+            font-size: 0.875rem;
+        }
+
+        .tree-item:hover {
+            background: var(--color-bg);
+        }
+
+        .tree-item.active {
+            background: var(--color-primary);
+            color: white;
+        }
+
+        .tree-icon {
+            font-size: 1rem;
+        }
+
+        .tree-children {
+            padding-left: 1rem;
+        }
+
+        .code-editor {
+            display: flex;
+            flex-direction: column;
+            background: var(--color-surface);
+        }
+
+        .editor-tabs {
+            display: flex;
+            gap: 0.25rem;
+            padding: 0.5rem;
+            background: var(--color-bg);
+            border-bottom: 1px solid var(--color-border);
+            overflow-x: auto;
+        }
+
+        .editor-tab {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: 0.375rem 0.375rem 0 0;
+            cursor: pointer;
+            font-size: 0.875rem;
+        }
+
+        .editor-tab.active {
+            background: var(--color-surface);
+            border-bottom-color: var(--color-surface);
+        }
+
+        .tab-close {
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--color-text-muted);
+            font-size: 1.25rem;
+            line-height: 1;
+            padding: 0;
+        }
+
+        .tab-close:hover {
+            color: var(--color-danger);
+        }
+
+        .editor-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .editor-toolbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem 1rem;
+            background: var(--color-bg);
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .editor-path {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+            font-family: monospace;
+        }
+
+        .editor-actions {
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .code-view {
+            flex: 1;
+            display: flex;
+            overflow: auto;
+            background: #0f172a;
+        }
+
+        .line-numbers {
+            padding: 1rem 0.5rem;
+            background: #1e293b;
+            color: #64748b;
+            text-align: right;
+            font-family: 'Monaco', 'Menlo', monospace;
+            font-size: 0.875rem;
+            line-height: 1.6;
+            user-select: none;
+            border-right: 1px solid #334155;
+        }
+
+        .line-number {
+            padding: 0 0.5rem;
+        }
+
+        .code-content {
+            flex: 1;
+            padding: 1rem;
+            margin: 0;
+            color: #e2e8f0;
+            font-family: 'Monaco', 'Menlo', monospace;
+            font-size: 0.875rem;
+            line-height: 1.6;
+            overflow-x: auto;
+        }
+
+        .code-content code {
+            background: none;
+            padding: 0;
+        }
+
+        .keyword { color: #c792ea; }
+        .function { color: #82aaff; }
+        .string { color: #c3e88d; }
+        .number { color: #f78c6c; }
+        .comment { color: #676e95; font-style: italic; }
+        .decorator { color: #89ddff; }
+        .type { color: #ffcb6b; }
+
+        .file-info-panel {
+            padding: 1rem;
+            background: var(--color-bg);
+            border-top: 1px solid var(--color-border);
+        }
+
+        .info-section {
+            margin-bottom: 1.5rem;
+        }
+
+        .info-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-section h4 {
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.75rem;
+        }
+
+        .info-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+
+        .info-label {
+            font-size: 0.75rem;
+            color: var(--color-text-muted);
+        }
+
+        .info-value {
+            font-weight: 500;
+            font-size: 0.875rem;
+        }
+
+        .git-status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.375rem 0.75rem;
+            background: #fef3c7;
+            color: #92400e;
+            border-radius: 0.25rem;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .git-status-badge.modified {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .git-info {
+            font-size: 0.75rem;
+            color: var(--color-text-muted);
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+
+        .ai-insights {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .insight-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+        }
+
+        .insight-item.warning {
+            color: var(--color-warning);
+        }
+
+        .insight-icon {
+            font-size: 1rem;
+        }
+    </style>
+</body>
+</html>

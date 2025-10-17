@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant - DBBASIC Studio</title>
+    <link rel="stylesheet" href="../../static/css/admin.css">
+</head>
+<body>
+    <div class="studio-container">
+        <header class="studio-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">DBBASIC Studio</span>
+            </div>
+            <div class="header-actions">
+                <span class="project-name">myblog/</span>
+                <button class="btn-icon" title="Deploy">🚀</button>
+                <button class="btn-icon" title="Settings">⚙️</button>
+            </div>
+        </header>
+
+        <div class="studio-layout">
+            <nav class="sidebar">
+                <a href="../../index.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Dashboard</span>
+                </a>
+                <a href="database.html" class="nav-item">
+                    <span class="nav-icon">🗄️</span>
+                    <span class="nav-label">Database</span>
+                </a>
+                <a href="posts/list.html" class="nav-item">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-label">Posts</span>
+                </a>
+                <a href="users/list.html" class="nav-item">
+                    <span class="nav-icon">👥</span>
+                    <span class="nav-label">Users</span>
+                </a>
+                <div class="nav-divider"></div>
+                <a href="jobs.html" class="nav-item">
+                    <span class="nav-icon">⏰</span>
+                    <span class="nav-label">Jobs</span>
+                </a>
+                <a href="logs.html" class="nav-item">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Logs</span>
+                </a>
+                <a href="deploy.html" class="nav-item">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-label">Deploy</span>
+                </a>
+            </nav>
+
+            <main class="main-content ai-main">
+                <div class="content-header">
+                    <div>
+                        <h1>🤖 AI Assistant</h1>
+                        <div class="breadcrumb">Home / AI Assistant</div>
+                    </div>
+                </div>
+
+                <!-- AI Chat Interface -->
+                <div class="ai-chat-container">
+                    <div class="ai-chat-messages">
+                        <!-- Welcome Message -->
+                        <div class="ai-chat-message ai-message">
+                            <div class="message-avatar">🤖</div>
+                            <div class="message-bubble">
+                                <div class="message-header">
+                                    <strong>AI Assistant</strong>
+                                    <span class="message-time">Now</span>
+                                </div>
+                                <div class="message-text">
+                                    <p>Hi! I'm your DBBASIC AI Assistant. I can help you:</p>
+                                    <ul>
+                                        <li>🏗️ <strong>Build features</strong> - "Add image uploads to posts"</li>
+                                        <li>🗄️ <strong>Modify database</strong> - "Create a comments table"</li>
+                                        <li>✏️ <strong>Edit code</strong> - "Add validation to user emails"</li>
+                                        <li>🚀 <strong>Deploy</strong> - "Deploy to production"</li>
+                                        <li>🐛 <strong>Debug</strong> - "Why are my posts not showing?"</li>
+                                    </ul>
+                                    <p>What would you like to build?</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Example: User asks about feature -->
+                        <div class="ai-chat-message user-message">
+                            <div class="message-bubble">
+                                <div class="message-header">
+                                    <strong>You</strong>
+                                    <span class="message-time">Just now</span>
+                                </div>
+                                <div class="message-text">
+                                    Add image uploads to posts with automatic resizing
+                                </div>
+                            </div>
+                            <div class="message-avatar">👤</div>
+                        </div>
+
+                        <!-- AI Response with Actions -->
+                        <div class="ai-chat-message ai-message">
+                            <div class="message-avatar">🤖</div>
+                            <div class="message-bubble">
+                                <div class="message-header">
+                                    <strong>AI Assistant</strong>
+                                    <span class="message-time">Just now</span>
+                                </div>
+                                <div class="message-text">
+                                    <p>I'll add image upload functionality to your posts. Here's what I'll do:</p>
+
+                                    <div class="ai-plan">
+                                        <div class="plan-step completed">
+                                            <span class="step-icon">✅</span>
+                                            <div class="step-content">
+                                                <strong>Create uploads table</strong>
+                                                <code>data/uploads.tsv</code>
+                                            </div>
+                                        </div>
+                                        <div class="plan-step completed">
+                                            <span class="step-icon">✅</span>
+                                            <div class="step-content">
+                                                <strong>Add upload route</strong>
+                                                <code>routes/admin/upload.py</code>
+                                            </div>
+                                        </div>
+                                        <div class="plan-step completed">
+                                            <span class="step-icon">✅</span>
+                                            <div class="step-content">
+                                                <strong>Create image processing job</strong>
+                                                <code>jobs/resize_images.py</code>
+                                            </div>
+                                        </div>
+                                        <div class="plan-step completed">
+                                            <span class="step-icon">✅</span>
+                                            <div class="step-content">
+                                                <strong>Update post editor</strong>
+                                                Added image picker to <code>templates/admin/posts/edit.html</code>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="ai-result">
+                                        <p>✨ Done! Image uploads are now active.</p>
+                                        <p>Images will be automatically resized to 800px wide, with thumbnails at 300px.</p>
+                                    </div>
+
+                                    <div class="ai-actions">
+                                        <button class="btn-secondary-small">View Changes</button>
+                                        <button class="btn-secondary-small">Undo</button>
+                                        <button class="btn-primary-small">Test Upload</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Code Preview -->
+                        <div class="ai-chat-message ai-message">
+                            <div class="message-avatar">🤖</div>
+                            <div class="message-bubble">
+                                <div class="message-header">
+                                    <strong>AI Assistant</strong>
+                                    <span class="message-time">Just now</span>
+                                </div>
+                                <div class="message-text">
+                                    <p>Here's the upload handler I created:</p>
+                                    <div class="code-preview">
+                                        <div class="code-header">
+                                            <span class="code-file">routes/admin/upload.py</span>
+                                            <button class="btn-icon-small">📋 Copy</button>
+                                        </div>
+                                        <pre><code>from dbbasic import router, upload, tsv
+from PIL import Image
+
+@router.post("/admin/upload")
+def handle_upload(file):
+    # Save original
+    path = upload.save(file, "uploads/")
+
+    # Resize for web
+    img = Image.open(path)
+    img.thumbnail((800, 800))
+    web_path = upload.save_resized(img, "uploads/web/")
+
+    # Create thumbnail
+    img.thumbnail((300, 300))
+    thumb_path = upload.save_resized(img, "uploads/thumbs/")
+
+    # Store metadata
+    tsv.insert("uploads", {
+        "filename": file.filename,
+        "original": path,
+        "web": web_path,
+        "thumbnail": thumb_path,
+        "size": file.size
+    })
+
+    return {"url": web_path}</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Input Area -->
+                    <div class="ai-chat-input">
+                        <div class="chat-suggestions">
+                            <button class="suggestion-chip">"Add comments to posts"</button>
+                            <button class="suggestion-chip">"Create a contact form"</button>
+                            <button class="suggestion-chip">"Add RSS feed"</button>
+                            <button class="suggestion-chip">"Set up email notifications"</button>
+                        </div>
+                        <div class="chat-input-row">
+                            <textarea placeholder="Describe what you want to build..." rows="2"></textarea>
+                            <button class="btn-primary btn-send">
+                                <span>Send</span>
+                                <span class="keyboard-hint">⌘↵</span>
+                            </button>
+                        </div>
+                        <div class="chat-input-footer">
+                            <div class="chat-context">
+                                Context: <span class="context-badge">Full project</span>
+                            </div>
+                            <div class="chat-tips">
+                                💡 Tip: Be specific for better results
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Context Sidebar -->
+            <aside class="ai-assistant context-sidebar">
+                <div class="ai-header">
+                    <span class="ai-icon">📋</span>
+                    <span class="ai-title">Context</span>
+                    <button class="ai-toggle">−</button>
+                </div>
+
+                <div class="ai-content">
+                    <div class="context-section">
+                        <h3>Project Info</h3>
+                        <div class="context-item">
+                            <span class="context-label">Name</span>
+                            <span class="context-value">myblog</span>
+                        </div>
+                        <div class="context-item">
+                            <span class="context-label">Framework</span>
+                            <span class="context-value">DBBASIC 0.1.0</span>
+                        </div>
+                        <div class="context-item">
+                            <span class="context-label">Python</span>
+                            <span class="context-value">3.12</span>
+                        </div>
+                    </div>
+
+                    <div class="context-section">
+                        <h3>Database Tables</h3>
+                        <div class="context-list">
+                            <div class="context-list-item">
+                                <span class="context-icon">📝</span>
+                                <span>posts.tsv (145 rows)</span>
+                            </div>
+                            <div class="context-list-item">
+                                <span class="context-icon">👥</span>
+                                <span>users.tsv (23 rows)</span>
+                            </div>
+                            <div class="context-list-item">
+                                <span class="context-icon">💬</span>
+                                <span>comments.tsv (892 rows)</span>
+                            </div>
+                            <div class="context-list-item">
+                                <span class="context-icon">🖼️</span>
+                                <span>uploads.tsv (67 rows)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="context-section">
+                        <h3>Recent Changes</h3>
+                        <div class="context-timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-icon">✅</div>
+                                <div class="timeline-content">
+                                    <div class="timeline-title">Image uploads added</div>
+                                    <div class="timeline-time">Just now</div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-icon">📝</div>
+                                <div class="timeline-content">
+                                    <div class="timeline-title">Post created</div>
+                                    <div class="timeline-time">2 hours ago</div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-icon">🚀</div>
+                                <div class="timeline-content">
+                                    <div class="timeline-title">Deployed v1.2.3</div>
+                                    <div class="timeline-time">1 day ago</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="context-section">
+                        <h3>AI Settings</h3>
+                        <div class="context-settings">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                <span>Auto-apply changes</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                <span>Show code previews</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox">
+                                <span>Verbose explanations</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+</body>
+</html>

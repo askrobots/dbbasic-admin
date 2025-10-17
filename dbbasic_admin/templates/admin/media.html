@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Library - DBBASIC Studio</title>
+    <link rel="stylesheet" href="../../static/css/admin.css">
+</head>
+<body>
+    <div class="studio-container">
+        <header class="studio-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">DBBASIC Studio</span>
+            </div>
+            <div class="header-actions">
+                <span class="project-name">myblog/</span>
+                <button class="btn-icon" title="Deploy">🚀</button>
+                <button class="btn-icon" title="Settings">⚙️</button>
+            </div>
+        </header>
+
+        <div class="studio-layout">
+            <nav class="sidebar">
+                <a href="../../index.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Dashboard</span>
+                </a>
+                <a href="code.html" class="nav-item">
+                    <span class="nav-icon">💻</span>
+                    <span class="nav-label">Code</span>
+                </a>
+                <a href="database.html" class="nav-item">
+                    <span class="nav-icon">🗄️</span>
+                    <span class="nav-label">Database</span>
+                </a>
+                <a href="posts/list.html" class="nav-item">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-label">Posts</span>
+                </a>
+                <a href="users/list.html" class="nav-item">
+                    <span class="nav-icon">👥</span>
+                    <span class="nav-label">Users</span>
+                </a>
+                <a href="themes.html" class="nav-item">
+                    <span class="nav-icon">🎨</span>
+                    <span class="nav-label">Themes</span>
+                </a>
+                <a href="media.html" class="nav-item active">
+                    <span class="nav-icon">🖼️</span>
+                    <span class="nav-label">Media</span>
+                </a>
+                <div class="nav-divider"></div>
+                <a href="review.html" class="nav-item">
+                    <span class="nav-icon">✅</span>
+                    <span class="nav-label">Review</span>
+                    <span class="nav-badge">3</span>
+                </a>
+                <a href="metrics.html" class="nav-item">
+                    <span class="nav-icon">📈</span>
+                    <span class="nav-label">Metrics</span>
+                </a>
+                <a href="analytics.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Analytics</span>
+                </a>
+                <a href="jobs.html" class="nav-item">
+                    <span class="nav-icon">⏰</span>
+                    <span class="nav-label">Jobs</span>
+                </a>
+                <a href="logs.html" class="nav-item">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Logs</span>
+                </a>
+                <a href="deploy.html" class="nav-item">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-label">Deploy</span>
+                </a>
+                <a href="backup.html" class="nav-item">
+                    <span class="nav-icon">💾</span>
+                    <span class="nav-label">Backup</span>
+                </a>
+                <a href="settings.html" class="nav-item">
+                    <span class="nav-icon">⚙️</span>
+                    <span class="nav-label">Settings</span>
+                </a>
+            </nav>
+
+            <main class="main-content">
+                <div class="content-header">
+                    <div>
+                        <h1>Media Library</h1>
+                        <div class="breadcrumb">Home / Media</div>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn-primary">⬆️ Upload Files</button>
+                    </div>
+                </div>
+
+                <!-- Upload Zone -->
+                <div class="card upload-zone">
+                    <div class="upload-area">
+                        <div class="upload-icon">⬆️</div>
+                        <div class="upload-text">
+                            <strong>Drop files here or click to upload</strong>
+                            <div class="upload-hint">Supports: Images (JPG, PNG, GIF, WebP), Documents (PDF), Videos (MP4)</div>
+                        </div>
+                        <button class="btn-primary">Choose Files</button>
+                    </div>
+                </div>
+
+                <!-- Filter & Search -->
+                <div class="card filters-card">
+                    <div class="filters-row">
+                        <input type="search" placeholder="Search files..." class="search-input">
+                        <select class="filter-select">
+                            <option>All Types</option>
+                            <option>Images</option>
+                            <option>Documents</option>
+                            <option>Videos</option>
+                        </select>
+                        <select class="filter-select">
+                            <option>All Dates</option>
+                            <option>Today</option>
+                            <option>This Week</option>
+                            <option>This Month</option>
+                        </select>
+                        <div class="view-toggle">
+                            <button class="view-btn active" title="Grid View">⊞</button>
+                            <button class="view-btn" title="List View">☰</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Storage Info -->
+                <div class="card">
+                    <div class="storage-header">
+                        <h2>Storage Usage</h2>
+                        <div class="storage-used">138 MB of 10 GB used (1.4%)</div>
+                    </div>
+                    <div class="storage-bar">
+                        <div class="storage-fill" style="width: 1.4%"></div>
+                    </div>
+                    <div class="storage-breakdown">
+                        <div class="storage-type">
+                            <span class="storage-label">🖼️ Images</span>
+                            <span class="storage-value">125 MB</span>
+                        </div>
+                        <div class="storage-type">
+                            <span class="storage-label">📄 Documents</span>
+                            <span class="storage-value">8 MB</span>
+                        </div>
+                        <div class="storage-type">
+                            <span class="storage-label">🎥 Videos</span>
+                            <span class="storage-value">5 MB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media Grid -->
+                <div class="card">
+                    <h2>All Files (67)</h2>
+                    <div class="media-grid">
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <img src="https://placehold.co/300x200/3b82f6/ffffff?text=Hero+Image" alt="Hero Image">
+                                <div class="media-overlay">
+                                    <button class="btn-icon-white" title="View">👁️</button>
+                                    <button class="btn-icon-white" title="Edit">✏️</button>
+                                    <button class="btn-icon-white" title="Delete">🗑️</button>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <div class="media-name">hero-image.jpg</div>
+                                <div class="media-meta">1920×1080 • 246 KB</div>
+                            </div>
+                        </div>
+
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <img src="https://placehold.co/300x200/10b981/ffffff?text=Screenshot" alt="Screenshot">
+                                <div class="media-overlay">
+                                    <button class="btn-icon-white" title="View">👁️</button>
+                                    <button class="btn-icon-white" title="Edit">✏️</button>
+                                    <button class="btn-icon-white" title="Delete">🗑️</button>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <div class="media-name">screenshot.png</div>
+                                <div class="media-meta">2560×1440 • 512 KB</div>
+                            </div>
+                        </div>
+
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <img src="https://placehold.co/300x200/f59e0b/ffffff?text=Diagram" alt="Diagram">
+                                <div class="media-overlay">
+                                    <button class="btn-icon-white" title="View">👁️</button>
+                                    <button class="btn-icon-white" title="Edit">✏️</button>
+                                    <button class="btn-icon-white" title="Delete">🗑️</button>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <div class="media-name">diagram.jpg</div>
+                                <div class="media-meta">1280×720 • 189 KB</div>
+                            </div>
+                        </div>
+
+                        <div class="media-item">
+                            <div class="media-thumbnail document">
+                                <div class="document-icon">📄</div>
+                                <div class="document-ext">PDF</div>
+                                <div class="media-overlay">
+                                    <button class="btn-icon-white" title="View">👁️</button>
+                                    <button class="btn-icon-white" title="Download">⬇️</button>
+                                    <button class="btn-icon-white" title="Delete">🗑️</button>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <div class="media-name">documentation.pdf</div>
+                                <div class="media-meta">PDF • 2.4 MB</div>
+                            </div>
+                        </div>
+
+                        <div class="media-item">
+                            <div class="media-thumbnail video">
+                                <div class="video-icon">🎥</div>
+                                <div class="video-duration">2:34</div>
+                                <div class="media-overlay">
+                                    <button class="btn-icon-white" title="Play">▶️</button>
+                                    <button class="btn-icon-white" title="Edit">✏️</button>
+                                    <button class="btn-icon-white" title="Delete">🗑️</button>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <div class="media-name">demo-video.mp4</div>
+                                <div class="media-meta">1080p • 45 MB</div>
+                            </div>
+                        </div>
+
+                        <div class="media-item">
+                            <div class="media-thumbnail">
+                                <img src="https://placehold.co/300x200/8b5cf6/ffffff?text=Product" alt="Product">
+                                <div class="media-overlay">
+                                    <button class="btn-icon-white" title="View">👁️</button>
+                                    <button class="btn-icon-white" title="Edit">✏️</button>
+                                    <button class="btn-icon-white" title="Delete">🗑️</button>
+                                </div>
+                            </div>
+                            <div class="media-info">
+                                <div class="media-name">product-photo.jpg</div>
+                                <div class="media-meta">800×600 • 124 KB</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media Data -->
+                <div class="card">
+                    <h2>Media Data (TSV)</h2>
+                    <div class="data-source">
+                        <div class="data-source-icon">📄</div>
+                        <div class="data-source-info">
+                            <div class="data-source-title">data/uploads.tsv</div>
+                            <div class="data-source-description">
+                                All uploaded files tracked in TSV format. Actual files stored in <code>uploads/</code> directory.
+                                Images automatically processed: original, web (800px), thumbnail (300px).
+                            </div>
+                            <div class="data-source-meta">
+                                67 files • Last upload: 2 hours ago
+                            </div>
+                        </div>
+                        <button class="btn-secondary-small">View TSV</button>
+                    </div>
+                </div>
+            </main>
+
+            <aside class="ai-assistant">
+                <div class="ai-header">
+                    <span class="ai-icon">🤖</span>
+                    <span class="ai-title">AI Assistant</span>
+                    <button class="ai-toggle">−</button>
+                </div>
+
+                <div class="ai-content">
+                    <div class="ai-messages">
+                        <div class="ai-message ai-message-assistant">
+                            <div class="message-content">
+                                I can help you optimize images, organize files, or set up automatic processing. What would you like to do?
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ai-suggestions">
+                        <div class="suggestion-title">Try asking:</div>
+                        <button class="suggestion-btn">"Optimize all images"</button>
+                        <button class="suggestion-btn">"Generate thumbnails"</button>
+                        <button class="suggestion-btn">"Clean up unused files"</button>
+                    </div>
+
+                    <div class="ai-input">
+                        <textarea placeholder="Ask AI about media..." rows="3"></textarea>
+                        <button class="btn-primary">Send</button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <style>
+        .upload-zone {
+            background: var(--color-bg);
+            border: 2px dashed var(--color-border);
+        }
+
+        .upload-area {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+            padding: 3rem;
+            text-align: center;
+        }
+
+        .upload-icon {
+            font-size: 3rem;
+        }
+
+        .upload-text {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .upload-hint {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+        }
+
+        .view-toggle {
+            display: flex;
+            gap: 0.25rem;
+            border: 1px solid var(--color-border);
+            border-radius: 0.375rem;
+            overflow: hidden;
+        }
+
+        .view-btn {
+            padding: 0.5rem 0.75rem;
+            background: var(--color-surface);
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .view-btn.active {
+            background: var(--color-primary);
+            color: white;
+        }
+
+        .storage-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .storage-used {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+        }
+
+        .storage-bar {
+            height: 1.5rem;
+            background: var(--color-bg);
+            border-radius: 0.5rem;
+            overflow: hidden;
+            margin-bottom: 1rem;
+        }
+
+        .storage-fill {
+            height: 100%;
+            background: var(--color-primary);
+        }
+
+        .storage-breakdown {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .storage-type {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+
+        .storage-label {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+        }
+
+        .storage-value {
+            font-weight: 600;
+        }
+
+        .media-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .media-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .media-thumbnail {
+            position: relative;
+            aspect-ratio: 3/2;
+            background: var(--color-bg);
+            border-radius: 0.5rem;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .media-thumbnail img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .media-thumbnail.document,
+        .media-thumbnail.video {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .document-icon,
+        .video-icon {
+            font-size: 3rem;
+        }
+
+        .document-ext {
+            position: absolute;
+            bottom: 0.5rem;
+            right: 0.5rem;
+            padding: 0.25rem 0.5rem;
+            background: var(--color-surface);
+            border-radius: 0.25rem;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .video-duration {
+            position: absolute;
+            bottom: 0.5rem;
+            right: 0.5rem;
+            padding: 0.25rem 0.5rem;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            border-radius: 0.25rem;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .media-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            opacity: 0;
+            transition: opacity 0.15s;
+        }
+
+        .media-item:hover .media-overlay {
+            opacity: 1;
+        }
+
+        .btn-icon-white {
+            width: 2rem;
+            height: 2rem;
+            background: white;
+            border: none;
+            border-radius: 0.25rem;
+            cursor: pointer;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .media-info {
+            padding: 0.75rem 0;
+        }
+
+        .media-name {
+            font-weight: 500;
+            font-size: 0.875rem;
+            margin-bottom: 0.25rem;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .media-meta {
+            font-size: 0.75rem;
+            color: var(--color-text-muted);
+        }
+
+        .nav-badge {
+            margin-left: auto;
+            padding: 0.125rem 0.5rem;
+            background: var(--color-danger);
+            color: white;
+            border-radius: 1rem;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+    </style>
+</body>
+</html>

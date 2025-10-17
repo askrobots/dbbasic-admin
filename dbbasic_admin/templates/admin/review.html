@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review Queue - DBBASIC Studio</title>
+    <link rel="stylesheet" href="../../static/css/admin.css">
+</head>
+<body>
+    <div class="studio-container">
+        <header class="studio-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">DBBASIC Studio</span>
+            </div>
+            <div class="header-actions">
+                <span class="project-name">myblog/</span>
+                <button class="btn-icon" title="Deploy">🚀</button>
+                <button class="btn-icon" title="Settings">⚙️</button>
+            </div>
+        </header>
+
+        <div class="studio-layout">
+            <nav class="sidebar">
+                <a href="../../index.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Dashboard</span>
+                </a>
+                <a href="code.html" class="nav-item">
+                    <span class="nav-icon">💻</span>
+                    <span class="nav-label">Code</span>
+                </a>
+                <a href="database.html" class="nav-item">
+                    <span class="nav-icon">🗄️</span>
+                    <span class="nav-label">Database</span>
+                </a>
+                <a href="posts/list.html" class="nav-item">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-label">Posts</span>
+                </a>
+                <a href="users/list.html" class="nav-item">
+                    <span class="nav-icon">👥</span>
+                    <span class="nav-label">Users</span>
+                </a>
+                <a href="themes.html" class="nav-item">
+                    <span class="nav-icon">🎨</span>
+                    <span class="nav-label">Themes</span>
+                </a>
+                <a href="media.html" class="nav-item">
+                    <span class="nav-icon">🖼️</span>
+                    <span class="nav-label">Media</span>
+                </a>
+                <div class="nav-divider"></div>
+                <a href="review.html" class="nav-item active">
+                    <span class="nav-icon">✅</span>
+                    <span class="nav-label">Review</span>
+                    <span class="nav-badge">3</span>
+                </a>
+                <a href="metrics.html" class="nav-item">
+                    <span class="nav-icon">📈</span>
+                    <span class="nav-label">Metrics</span>
+                </a>
+                <a href="analytics.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Analytics</span>
+                </a>
+                <a href="jobs.html" class="nav-item">
+                    <span class="nav-icon">⏰</span>
+                    <span class="nav-label">Jobs</span>
+                </a>
+                <a href="logs.html" class="nav-item">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Logs</span>
+                </a>
+                <a href="deploy.html" class="nav-item">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-label">Deploy</span>
+                </a>
+                <a href="backup.html" class="nav-item">
+                    <span class="nav-icon">💾</span>
+                    <span class="nav-label">Backup</span>
+                </a>
+                <a href="settings.html" class="nav-item">
+                    <span class="nav-icon">⚙️</span>
+                    <span class="nav-label">Settings</span>
+                </a>
+            </nav>
+
+            <main class="main-content">
+                <div class="content-header">
+                    <div>
+                        <h1>Review Queue</h1>
+                        <div class="breadcrumb">Home / Review</div>
+                    </div>
+                    <div class="header-actions">
+                        <span class="pending-count">3 items pending</span>
+                    </div>
+                </div>
+
+                <!-- Review Tabs -->
+                <div class="review-tabs">
+                    <button class="review-tab active">
+                        Comments <span class="tab-count">3</span>
+                    </button>
+                    <button class="review-tab">
+                        Posts <span class="tab-count">0</span>
+                    </button>
+                    <button class="review-tab">
+                        Users <span class="tab-count">0</span>
+                    </button>
+                    <button class="review-tab">
+                        Reports <span class="tab-count">0</span>
+                    </button>
+                </div>
+
+                <!-- Pending Comments -->
+                <div class="card">
+                    <div class="review-header">
+                        <h2>Pending Comments</h2>
+                        <div class="bulk-actions">
+                            <button class="btn-secondary-small">Approve All</button>
+                            <button class="btn-danger-outline-small">Delete All</button>
+                        </div>
+                    </div>
+
+                    <div class="review-list">
+                        <!-- Comment 1 -->
+                        <div class="review-item">
+                            <div class="review-content">
+                                <div class="review-author">
+                                    <div class="author-avatar">LS</div>
+                                    <div class="author-info">
+                                        <div class="author-name">Lisa Garcia</div>
+                                        <div class="author-email">lisa@example.com</div>
+                                    </div>
+                                </div>
+
+                                <div class="review-post-ref">
+                                    On: <a href="#" class="post-link">Why Rails Generators Aren't Enough</a>
+                                </div>
+
+                                <div class="review-text">
+                                    Rails is still great, but I see your point about generators being limited.
+                                    Have you considered trying Hotwire? It makes Rails much more productive
+                                    without needing a complex JavaScript setup.
+                                </div>
+
+                                <div class="review-meta">
+                                    <span>Posted: 2 hours ago</span>
+                                    <span>•</span>
+                                    <span>IP: 192.168.1.45</span>
+                                    <span>•</span>
+                                    <span class="spam-score">Spam Score: 2/100</span>
+                                </div>
+                            </div>
+
+                            <div class="review-actions">
+                                <button class="btn-success">✓ Approve</button>
+                                <button class="btn-secondary">Edit</button>
+                                <button class="btn-secondary">Mark Spam</button>
+                                <button class="btn-danger-outline">Delete</button>
+                            </div>
+                        </div>
+
+                        <!-- Comment 2 -->
+                        <div class="review-item">
+                            <div class="review-content">
+                                <div class="review-author">
+                                    <div class="author-avatar">JB</div>
+                                    <div class="author-info">
+                                        <div class="author-name">James Brown</div>
+                                        <div class="author-email">james@suspicious-domain.xyz</div>
+                                    </div>
+                                </div>
+
+                                <div class="review-post-ref">
+                                    On: <a href="#" class="post-link">Getting Started with DBBASIC</a>
+                                </div>
+
+                                <div class="review-text">
+                                    Nice article! Check out my website for more web development tips!
+                                    http://definitely-not-spam.biz - Best SEO services guaranteed!
+                                </div>
+
+                                <div class="review-meta">
+                                    <span>Posted: 5 hours ago</span>
+                                    <span>•</span>
+                                    <span>IP: 123.45.67.89</span>
+                                    <span>•</span>
+                                    <span class="spam-score warning">⚠️ Spam Score: 87/100</span>
+                                </div>
+
+                                <div class="spam-warning">
+                                    <strong>⚠️ Potential Spam Detected:</strong>
+                                    <ul>
+                                        <li>Contains suspicious link</li>
+                                        <li>Email domain has low reputation</li>
+                                        <li>Generic positive comment</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="review-actions">
+                                <button class="btn-success">✓ Approve</button>
+                                <button class="btn-secondary">Edit</button>
+                                <button class="btn-warning">Mark Spam</button>
+                                <button class="btn-danger-outline">Delete</button>
+                            </div>
+                        </div>
+
+                        <!-- Comment 3 -->
+                        <div class="review-item">
+                            <div class="review-content">
+                                <div class="review-author">
+                                    <div class="author-avatar">MK</div>
+                                    <div class="author-info">
+                                        <div class="author-name">Mike Kim</div>
+                                        <div class="author-email">mike@example.com</div>
+                                    </div>
+                                </div>
+
+                                <div class="review-post-ref">
+                                    On: <a href="#" class="post-link">TSV Files as a Database</a>
+                                </div>
+
+                                <div class="review-text">
+                                    This is fascinating! I never thought about using TSV files for a database.
+                                    How does it handle concurrent writes? Do you use file locking?
+                                </div>
+
+                                <div class="review-meta">
+                                    <span>Posted: 1 day ago</span>
+                                    <span>•</span>
+                                    <span>IP: 98.76.54.32</span>
+                                    <span>•</span>
+                                    <span class="spam-score">Spam Score: 1/100</span>
+                                </div>
+                            </div>
+
+                            <div class="review-actions">
+                                <button class="btn-success">✓ Approve</button>
+                                <button class="btn-secondary">Edit</button>
+                                <button class="btn-secondary">Mark Spam</button>
+                                <button class="btn-danger-outline">Delete</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Moderation Settings -->
+                <div class="card">
+                    <h2>Moderation Settings</h2>
+                    <div class="moderation-settings">
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <div class="setting-label">Automatic Approval</div>
+                                <div class="setting-description">Automatically approve comments from trusted users</div>
+                            </div>
+                            <div class="setting-value">
+                                <label class="toggle">
+                                    <input type="checkbox" checked>
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <div class="setting-label">Spam Filter</div>
+                                <div class="setting-description">Use AI to detect and block spam automatically</div>
+                            </div>
+                            <div class="setting-value">
+                                <label class="toggle">
+                                    <input type="checkbox" checked>
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <div class="setting-label">Link Moderation</div>
+                                <div class="setting-description">Hold comments with links for manual review</div>
+                            </div>
+                            <div class="setting-value">
+                                <label class="toggle">
+                                    <input type="checkbox" checked>
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="setting-item">
+                            <div class="setting-info">
+                                <div class="setting-label">Email Notifications</div>
+                                <div class="setting-description">Get notified when new comments need review</div>
+                            </div>
+                            <div class="setting-value">
+                                <label class="toggle">
+                                    <input type="checkbox">
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review Data -->
+                <div class="card">
+                    <h2>Review Queue Data</h2>
+                    <div class="data-source">
+                        <div class="data-source-icon">📄</div>
+                        <div class="data-source-info">
+                            <div class="data-source-title">data/comments.tsv (status=pending)</div>
+                            <div class="data-source-description">
+                                Comments awaiting moderation. Query with:
+                                <code>awk -F'\t' '$5 == "pending"' data/comments.tsv</code>
+                            </div>
+                            <div class="data-source-meta">
+                                3 pending • 892 total comments
+                            </div>
+                        </div>
+                        <button class="btn-secondary-small">View TSV</button>
+                    </div>
+                </div>
+            </main>
+
+            <aside class="ai-assistant">
+                <div class="ai-header">
+                    <span class="ai-icon">🤖</span>
+                    <span class="ai-title">AI Assistant</span>
+                    <button class="ai-toggle">−</button>
+                </div>
+
+                <div class="ai-content">
+                    <div class="ai-messages">
+                        <div class="ai-message ai-message-assistant">
+                            <div class="message-content">
+                                I can help you moderate comments, detect spam, or set up automatic filters. What would you like to do?
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ai-suggestions">
+                        <div class="suggestion-title">Try asking:</div>
+                        <button class="suggestion-btn">"Is this comment spam?"</button>
+                        <button class="suggestion-btn">"Create spam filter rules"</button>
+                        <button class="suggestion-btn">"Bulk approve safe comments"</button>
+                    </div>
+
+                    <div class="ai-input">
+                        <textarea placeholder="Ask AI about moderation..." rows="3"></textarea>
+                        <button class="btn-primary">Send</button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <style>
+        .pending-count {
+            font-weight: 600;
+            color: var(--color-warning);
+        }
+
+        .review-tabs {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .review-tab {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            background: none;
+            border: none;
+            border-bottom: 2px solid transparent;
+            cursor: pointer;
+            font-weight: 500;
+            color: var(--color-text-muted);
+        }
+
+        .review-tab.active {
+            color: var(--color-primary);
+            border-bottom-color: var(--color-primary);
+        }
+
+        .tab-count {
+            padding: 0.125rem 0.5rem;
+            background: var(--color-bg);
+            border-radius: 1rem;
+            font-size: 0.75rem;
+        }
+
+        .review-tab.active .tab-count {
+            background: var(--color-primary);
+            color: white;
+        }
+
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .bulk-actions {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .review-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .review-item {
+            padding: 1.5rem;
+            background: var(--color-bg);
+            border-radius: 0.5rem;
+            border: 1px solid var(--color-border);
+        }
+
+        .review-content {
+            margin-bottom: 1.5rem;
+        }
+
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .author-avatar {
+            width: 3rem;
+            height: 3rem;
+            border-radius: 50%;
+            background: var(--color-primary);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+        }
+
+        .author-name {
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .author-email {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+        }
+
+        .review-post-ref {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+            margin-bottom: 1rem;
+        }
+
+        .post-link {
+            color: var(--color-primary);
+            text-decoration: none;
+        }
+
+        .post-link:hover {
+            text-decoration: underline;
+        }
+
+        .review-text {
+            padding: 1rem;
+            background: var(--color-surface);
+            border-radius: 0.375rem;
+            border-left: 3px solid var(--color-border);
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .review-meta {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .spam-score {
+            font-weight: 500;
+        }
+
+        .spam-score.warning {
+            color: var(--color-danger);
+            font-weight: 600;
+        }
+
+        .spam-warning {
+            margin-top: 1rem;
+            padding: 1rem;
+            background: #fef3c7;
+            border: 1px solid #f59e0b;
+            border-radius: 0.375rem;
+            font-size: 0.875rem;
+        }
+
+        .spam-warning strong {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #92400e;
+        }
+
+        .spam-warning ul {
+            margin: 0;
+            padding-left: 1.5rem;
+        }
+
+        .spam-warning li {
+            color: #78350f;
+        }
+
+        .review-actions {
+            display: flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-success {
+            background: var(--color-success);
+            color: white;
+            border: none;
+            padding: 0.625rem 1.25rem;
+            border-radius: 0.375rem;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .btn-warning {
+            background: var(--color-warning);
+            color: white;
+            border: none;
+            padding: 0.625rem 1.25rem;
+            border-radius: 0.375rem;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .moderation-settings {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .toggle {
+            position: relative;
+            display: inline-block;
+            width: 48px;
+            height: 24px;
+        }
+
+        .toggle input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .toggle-slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: var(--color-border);
+            transition: 0.3s;
+            border-radius: 24px;
+        }
+
+        .toggle-slider:before {
+            position: absolute;
+            content: "";
+            height: 18px;
+            width: 18px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: 0.3s;
+            border-radius: 50%;
+        }
+
+        .toggle input:checked + .toggle-slider {
+            background-color: var(--color-primary);
+        }
+
+        .toggle input:checked + .toggle-slider:before {
+            transform: translateX(24px);
+        }
+    </style>
+</body>
+</html>

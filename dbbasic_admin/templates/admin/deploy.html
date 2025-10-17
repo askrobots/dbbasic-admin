@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deploy - DBBASIC Studio</title>
+    <link rel="stylesheet" href="../../static/css/admin.css">
+</head>
+<body>
+    <div class="studio-container">
+        <header class="studio-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">DBBASIC Studio</span>
+            </div>
+            <div class="header-actions">
+                <span class="project-name">myblog/</span>
+                <button class="btn-icon" title="Deploy">🚀</button>
+                <button class="btn-icon" title="Settings">⚙️</button>
+            </div>
+        </header>
+
+        <div class="studio-layout">
+            <nav class="sidebar">
+                <a href="../../index.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Dashboard</span>
+                </a>
+                <a href="database.html" class="nav-item">
+                    <span class="nav-icon">🗄️</span>
+                    <span class="nav-label">Database</span>
+                </a>
+                <a href="posts/list.html" class="nav-item">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-label">Posts</span>
+                </a>
+                <a href="users/list.html" class="nav-item">
+                    <span class="nav-icon">👥</span>
+                    <span class="nav-label">Users</span>
+                </a>
+                <div class="nav-divider"></div>
+                <a href="jobs.html" class="nav-item">
+                    <span class="nav-icon">⏰</span>
+                    <span class="nav-label">Jobs</span>
+                </a>
+                <a href="logs.html" class="nav-item">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Logs</span>
+                </a>
+                <a href="deploy.html" class="nav-item active">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-label">Deploy</span>
+                </a>
+            </nav>
+
+            <main class="main-content">
+                <div class="content-header">
+                    <div>
+                        <h1>Deploy</h1>
+                        <div class="breadcrumb">Home / Deploy</div>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn-primary">🚀 Deploy to Production</button>
+                    </div>
+                </div>
+
+                <!-- Current Status -->
+                <div class="card deploy-status">
+                    <div class="status-row">
+                        <div class="status-indicator">
+                            <div class="status-dot status-active"></div>
+                            <div class="status-info">
+                                <h3>Production</h3>
+                                <div class="status-details">v1.2.3 • Deployed 1 day ago</div>
+                            </div>
+                        </div>
+                        <div class="status-actions">
+                            <a href="https://myblog.com" target="_blank" class="btn-secondary">View Site →</a>
+                        </div>
+                    </div>
+                    <div class="status-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">Server</span>
+                            <span class="meta-value">vps-123.example.com</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Uptime</span>
+                            <span class="meta-value">14 days, 3 hours</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Health</span>
+                            <span class="meta-value">✅ Healthy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Git Status -->
+                <div class="card">
+                    <h2>Git Status</h2>
+                    <div class="git-status">
+                        <div class="git-branch">
+                            <span class="git-icon">🔀</span>
+                            <span class="git-info">
+                                <strong>main</strong> • 3 commits ahead of production
+                            </span>
+                        </div>
+                        <div class="git-changes">
+                            <div class="change-item">
+                                <span class="change-type added">M</span>
+                                <span class="change-file">routes/admin/upload.py</span>
+                            </div>
+                            <div class="change-item">
+                                <span class="change-type added">A</span>
+                                <span class="change-file">data/uploads.tsv</span>
+                            </div>
+                            <div class="change-item">
+                                <span class="change-type modified">M</span>
+                                <span class="change-file">templates/admin/posts/edit.html</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Commits -->
+                <div class="card">
+                    <h2>Ready to Deploy</h2>
+                    <div class="commits-list">
+                        <div class="commit-item">
+                            <div class="commit-hash">a7f3b2c</div>
+                            <div class="commit-info">
+                                <div class="commit-message">Add image upload functionality</div>
+                                <div class="commit-meta">John Doe • 2 hours ago</div>
+                            </div>
+                            <div class="commit-stats">
+                                <span class="stat-add">+127</span>
+                                <span class="stat-del">−12</span>
+                            </div>
+                        </div>
+                        <div class="commit-item">
+                            <div class="commit-hash">b8e4c3d</div>
+                            <div class="commit-info">
+                                <div class="commit-message">Update post editor with markdown preview</div>
+                                <div class="commit-meta">Jane Smith • 5 hours ago</div>
+                            </div>
+                            <div class="commit-stats">
+                                <span class="stat-add">+45</span>
+                                <span class="stat-del">−8</span>
+                            </div>
+                        </div>
+                        <div class="commit-item">
+                            <div class="commit-hash">c9f5d4e</div>
+                            <div class="commit-info">
+                                <div class="commit-message">Fix pagination on posts list</div>
+                                <div class="commit-meta">John Doe • 1 day ago</div>
+                            </div>
+                            <div class="commit-stats">
+                                <span class="stat-add">+12</span>
+                                <span class="stat-del">−5</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deploy History -->
+                <div class="card">
+                    <h2>Deploy History</h2>
+                    <div class="deploy-timeline">
+                        <div class="deploy-item success">
+                            <div class="deploy-status">
+                                <span class="deploy-icon">✅</span>
+                                <span class="deploy-badge">Success</span>
+                            </div>
+                            <div class="deploy-info">
+                                <div class="deploy-version">v1.2.3</div>
+                                <div class="deploy-details">
+                                    <span>Deployed 1 day ago</span>
+                                    <span>•</span>
+                                    <span>Duration: 23s</span>
+                                </div>
+                                <div class="deploy-message">Release: Bug fixes and improvements</div>
+                            </div>
+                            <button class="btn-secondary-small">View Logs</button>
+                        </div>
+
+                        <div class="deploy-item success">
+                            <div class="deploy-status">
+                                <span class="deploy-icon">✅</span>
+                                <span class="deploy-badge">Success</span>
+                            </div>
+                            <div class="deploy-info">
+                                <div class="deploy-version">v1.2.2</div>
+                                <div class="deploy-details">
+                                    <span>Deployed 3 days ago</span>
+                                    <span>•</span>
+                                    <span>Duration: 19s</span>
+                                </div>
+                                <div class="deploy-message">Feature: Add comment moderation</div>
+                            </div>
+                            <button class="btn-secondary-small">View Logs</button>
+                        </div>
+
+                        <div class="deploy-item failed">
+                            <div class="deploy-status">
+                                <span class="deploy-icon">❌</span>
+                                <span class="deploy-badge">Failed</span>
+                            </div>
+                            <div class="deploy-info">
+                                <div class="deploy-version">v1.2.1</div>
+                                <div class="deploy-details">
+                                    <span>Attempted 5 days ago</span>
+                                    <span>•</span>
+                                    <span>Duration: 12s</span>
+                                </div>
+                                <div class="deploy-message error-text">Error: Missing dependency</div>
+                            </div>
+                            <button class="btn-secondary-small">View Logs</button>
+                        </div>
+
+                        <div class="deploy-item success">
+                            <div class="deploy-status">
+                                <span class="deploy-icon">✅</span>
+                                <span class="deploy-badge">Success</span>
+                            </div>
+                            <div class="deploy-info">
+                                <div class="deploy-version">v1.2.0</div>
+                                <div class="deploy-details">
+                                    <span>Deployed 1 week ago</span>
+                                    <span>•</span>
+                                    <span>Duration: 31s</span>
+                                </div>
+                                <div class="deploy-message">Major: New admin interface</div>
+                            </div>
+                            <button class="btn-secondary-small">View Logs</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deploy Command Preview -->
+                <div class="card">
+                    <h2>Deploy Process</h2>
+                    <div class="terminal-preview">
+                        <div class="terminal-header">
+                            <span>What will happen:</span>
+                        </div>
+                        <pre class="terminal-content"><code>$ ssh vps-123.example.com 'cd /var/www/myblog && git pull'
+$ systemctl reload myblog
+$ dbbasic-deploy log
+
+✓ Pull latest code from git
+✓ Install dependencies
+✓ Run database migrations (if any)
+✓ Reload application server
+✓ Verify health check
+✓ Log deployment to data/deploys.tsv
+
+Estimated time: ~30 seconds</code></pre>
+                    </div>
+                </div>
+            </main>
+
+            <aside class="ai-assistant">
+                <div class="ai-header">
+                    <span class="ai-icon">🤖</span>
+                    <span class="ai-title">AI Assistant</span>
+                    <button class="ai-toggle">−</button>
+                </div>
+
+                <div class="ai-content">
+                    <div class="ai-messages">
+                        <div class="ai-message ai-message-assistant">
+                            <div class="message-content">
+                                Ready to deploy! I can help you:
+                                <ul>
+                                    <li>Deploy to production</li>
+                                    <li>Rollback to previous version</li>
+                                    <li>View deployment logs</li>
+                                    <li>Configure environments</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ai-suggestions">
+                        <div class="suggestion-title">Try asking:</div>
+                        <button class="suggestion-btn">"Deploy now"</button>
+                        <button class="suggestion-btn">"Rollback to v1.2.2"</button>
+                        <button class="suggestion-btn">"Show deploy logs"</button>
+                    </div>
+
+                    <div class="ai-input">
+                        <textarea placeholder="Ask AI about deployment..." rows="3"></textarea>
+                        <button class="btn-primary">Send</button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+</body>
+</html>

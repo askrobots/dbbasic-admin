@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - DBBASIC Studio</title>
+    <link rel="stylesheet" href="../../static/css/admin.css">
+</head>
+<body>
+    <div class="studio-container">
+        <header class="studio-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">DBBASIC Studio</span>
+            </div>
+            <div class="header-actions">
+                <span class="project-name">myblog/</span>
+                <button class="btn-icon" title="Deploy">🚀</button>
+                <button class="btn-icon" title="Settings">⚙️</button>
+            </div>
+        </header>
+
+        <div class="studio-layout">
+            <nav class="sidebar">
+                <a href="../../index.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Dashboard</span>
+                </a>
+                <a href="code.html" class="nav-item">
+                    <span class="nav-icon">💻</span>
+                    <span class="nav-label">Code</span>
+                </a>
+                <a href="database.html" class="nav-item">
+                    <span class="nav-icon">🗄️</span>
+                    <span class="nav-label">Database</span>
+                </a>
+                <a href="posts/list.html" class="nav-item">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-label">Posts</span>
+                </a>
+                <a href="users/list.html" class="nav-item">
+                    <span class="nav-icon">👥</span>
+                    <span class="nav-label">Users</span>
+                </a>
+                <div class="nav-divider"></div>
+                <a href="jobs.html" class="nav-item">
+                    <span class="nav-icon">⏰</span>
+                    <span class="nav-label">Jobs</span>
+                </a>
+                <a href="logs.html" class="nav-item">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Logs</span>
+                </a>
+                <a href="deploy.html" class="nav-item">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-label">Deploy</span>
+                </a>
+                <a href="settings.html" class="nav-item active">
+                    <span class="nav-icon">⚙️</span>
+                    <span class="nav-label">Settings</span>
+                </a>
+            </nav>
+
+            <main class="main-content">
+                <div class="content-header">
+                    <div>
+                        <h1>Settings</h1>
+                        <div class="breadcrumb">Home / Settings</div>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn-primary">Save Changes</button>
+                    </div>
+                </div>
+
+                <!-- Settings Navigation Tabs -->
+                <div class="settings-tabs">
+                    <button class="settings-tab active">General</button>
+                    <button class="settings-tab">Database</button>
+                    <button class="settings-tab">Security</button>
+                    <button class="settings-tab">Email</button>
+                    <button class="settings-tab">AI</button>
+                    <button class="settings-tab">Advanced</button>
+                </div>
+
+                <!-- General Settings -->
+                <div class="card">
+                    <h2>General Settings</h2>
+
+                    <div class="form-group">
+                        <label for="site_name">Site Name</label>
+                        <input type="text" id="site_name" class="form-input" value="My Blog">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="site_url">Site URL</label>
+                        <input type="url" id="site_url" class="form-input" value="https://myblog.com">
+                        <div class="form-hint">Your site's public URL</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="site_description">Site Description</label>
+                        <textarea id="site_description" class="form-textarea" rows="3">A simple blog built with DBBASIC</textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="timezone">Timezone</label>
+                        <select id="timezone" class="form-select">
+                            <option>UTC</option>
+                            <option selected>America/New_York</option>
+                            <option>America/Los_Angeles</option>
+                            <option>Europe/London</option>
+                            <option>Asia/Tokyo</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="language">Language</label>
+                        <select id="language" class="form-select">
+                            <option selected>English</option>
+                            <option>Spanish</option>
+                            <option>French</option>
+                            <option>German</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Database Settings -->
+                <div class="card">
+                    <h2>Database Configuration</h2>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">Database Type</div>
+                            <div class="setting-description">DBBASIC uses TSV files by default. Fast, simple, grep-able.</div>
+                        </div>
+                        <div class="setting-value">
+                            <span class="badge badge-blue">TSV Files</span>
+                        </div>
+                    </div>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">Data Directory</div>
+                            <div class="setting-description">Location where TSV files are stored</div>
+                        </div>
+                        <div class="setting-value">
+                            <code>data/</code>
+                        </div>
+                    </div>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">Auto Backup</div>
+                            <div class="setting-description">Automatically backup database files daily</div>
+                        </div>
+                        <div class="setting-value">
+                            <label class="toggle">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">Backup Retention</div>
+                            <div class="setting-description">How long to keep backup files</div>
+                        </div>
+                        <div class="setting-value">
+                            <select class="form-select" style="width: 150px;">
+                                <option>7 days</option>
+                                <option selected>30 days</option>
+                                <option>90 days</option>
+                                <option>1 year</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Security Settings -->
+                <div class="card">
+                    <h2>Security</h2>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">Authentication</div>
+                            <div class="setting-description">Using PAM (Unix system authentication)</div>
+                        </div>
+                        <div class="setting-value">
+                            <span class="badge badge-green">Active</span>
+                        </div>
+                    </div>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">Session Timeout</div>
+                            <div class="setting-description">Automatically log out inactive users</div>
+                        </div>
+                        <div class="setting-value">
+                            <select class="form-select" style="width: 150px;">
+                                <option>15 minutes</option>
+                                <option>30 minutes</option>
+                                <option selected>1 hour</option>
+                                <option>4 hours</option>
+                                <option>Never</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">Two-Factor Authentication</div>
+                            <div class="setting-description">Require 2FA for admin access</div>
+                        </div>
+                        <div class="setting-value">
+                            <label class="toggle">
+                                <input type="checkbox">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">IP Whitelist</div>
+                            <div class="setting-description">Restrict admin access to specific IPs</div>
+                        </div>
+                        <div class="setting-value">
+                            <button class="btn-secondary-small">Configure</button>
+                        </div>
+                    </div>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">Failed Login Attempts</div>
+                            <div class="setting-description">Lock account after failed attempts</div>
+                        </div>
+                        <div class="setting-value">
+                            <select class="form-select" style="width: 150px;">
+                                <option>3 attempts</option>
+                                <option selected>5 attempts</option>
+                                <option>10 attempts</option>
+                                <option>Disabled</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Email Settings -->
+                <div class="card">
+                    <h2>Email Configuration</h2>
+
+                    <div class="form-group">
+                        <label for="smtp_host">SMTP Host</label>
+                        <input type="text" id="smtp_host" class="form-input" value="smtp.example.com">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="smtp_port">SMTP Port</label>
+                            <input type="number" id="smtp_port" class="form-input" value="587">
+                        </div>
+                        <div class="form-group">
+                            <label for="smtp_encryption">Encryption</label>
+                            <select id="smtp_encryption" class="form-select">
+                                <option>None</option>
+                                <option selected>TLS</option>
+                                <option>SSL</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="smtp_username">SMTP Username</label>
+                        <input type="text" id="smtp_username" class="form-input" value="noreply@myblog.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="smtp_password">SMTP Password</label>
+                        <input type="password" id="smtp_password" class="form-input" value="••••••••">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="from_email">From Email</label>
+                        <input type="email" id="from_email" class="form-input" value="noreply@myblog.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="from_name">From Name</label>
+                        <input type="text" id="from_name" class="form-input" value="My Blog">
+                    </div>
+
+                    <button class="btn-secondary">Send Test Email</button>
+                </div>
+
+                <!-- AI Settings -->
+                <div class="card">
+                    <h2>AI Assistant Configuration</h2>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">AI Provider</div>
+                            <div class="setting-description">Choose your AI provider</div>
+                        </div>
+                        <div class="setting-value">
+                            <select class="form-select" style="width: 200px;">
+                                <option selected>Anthropic (Claude)</option>
+                                <option>OpenAI (GPT-4)</option>
+                                <option>Local (Ollama)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ai_api_key">API Key</label>
+                        <input type="password" id="ai_api_key" class="form-input" value="sk-ant-••••••••">
+                        <div class="form-hint">Your Anthropic API key (stored securely)</div>
+                    </div>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">Auto-Apply Changes</div>
+                            <div class="setting-description">Automatically apply AI-generated code</div>
+                        </div>
+                        <div class="setting-value">
+                            <label class="toggle">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">Show Code Previews</div>
+                            <div class="setting-description">Display code before applying</div>
+                        </div>
+                        <div class="setting-value">
+                            <label class="toggle">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">Conversation History</div>
+                            <div class="setting-description">How long to keep AI conversations</div>
+                        </div>
+                        <div class="setting-value">
+                            <select class="form-select" style="width: 150px;">
+                                <option>1 day</option>
+                                <option>7 days</option>
+                                <option selected>30 days</option>
+                                <option>Forever</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advanced Settings -->
+                <div class="card">
+                    <h2>Advanced Settings</h2>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">Debug Mode</div>
+                            <div class="setting-description">Show detailed error messages and logs</div>
+                        </div>
+                        <div class="setting-value">
+                            <label class="toggle">
+                                <input type="checkbox">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">Log Level</div>
+                            <div class="setting-description">Minimum log level to record</div>
+                        </div>
+                        <div class="setting-value">
+                            <select class="form-select" style="width: 150px;">
+                                <option>DEBUG</option>
+                                <option selected>INFO</option>
+                                <option>WARNING</option>
+                                <option>ERROR</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">Cache Enabled</div>
+                            <div class="setting-description">Enable in-memory caching for performance</div>
+                        </div>
+                        <div class="setting-value">
+                            <label class="toggle">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">Cache TTL</div>
+                            <div class="setting-description">How long to keep cached data</div>
+                        </div>
+                        <div class="setting-value">
+                            <select class="form-select" style="width: 150px;">
+                                <option>1 minute</option>
+                                <option>5 minutes</option>
+                                <option selected>15 minutes</option>
+                                <option>1 hour</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="max_upload_size">Max Upload Size (MB)</label>
+                        <input type="number" id="max_upload_size" class="form-input" value="10">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="workers">Worker Processes</label>
+                        <input type="number" id="workers" class="form-input" value="4">
+                        <div class="form-hint">Number of concurrent worker processes</div>
+                    </div>
+                </div>
+
+                <!-- Config Files -->
+                <div class="card">
+                    <h2>Configuration Files</h2>
+                    <div class="config-files">
+                        <div class="config-file">
+                            <div class="config-file-icon">⚙️</div>
+                            <div class="config-file-info">
+                                <div class="config-file-name">config.py</div>
+                                <div class="config-file-path">Application configuration</div>
+                            </div>
+                            <button class="btn-secondary-small">Edit</button>
+                        </div>
+
+                        <div class="config-file">
+                            <div class="config-file-icon">📄</div>
+                            <div class="config-file-info">
+                                <div class="config-file-name">.env</div>
+                                <div class="config-file-path">Environment variables</div>
+                            </div>
+                            <button class="btn-secondary-small">Edit</button>
+                        </div>
+
+                        <div class="config-file">
+                            <div class="config-file-icon">🔧</div>
+                            <div class="config-file-info">
+                                <div class="config-file-name">systemd/myblog.service</div>
+                                <div class="config-file-path">Systemd service configuration</div>
+                            </div>
+                            <button class="btn-secondary-small">Edit</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Danger Zone -->
+                <div class="card danger-zone">
+                    <h2>⚠️ Danger Zone</h2>
+
+                    <div class="danger-action">
+                        <div class="danger-info">
+                            <div class="danger-title">Clear Cache</div>
+                            <div class="danger-description">Remove all cached data</div>
+                        </div>
+                        <button class="btn-danger-outline">Clear Cache</button>
+                    </div>
+
+                    <div class="danger-action">
+                        <div class="danger-info">
+                            <div class="danger-title">Reset Settings</div>
+                            <div class="danger-description">Restore all settings to defaults</div>
+                        </div>
+                        <button class="btn-danger-outline">Reset Settings</button>
+                    </div>
+
+                    <div class="danger-action">
+                        <div class="danger-info">
+                            <div class="danger-title">Delete All Data</div>
+                            <div class="danger-description">Permanently delete all posts, users, and data</div>
+                        </div>
+                        <button class="btn-danger-outline">Delete Data</button>
+                    </div>
+                </div>
+            </main>
+
+            <aside class="ai-assistant">
+                <div class="ai-header">
+                    <span class="ai-icon">🤖</span>
+                    <span class="ai-title">AI Assistant</span>
+                    <button class="ai-toggle">−</button>
+                </div>
+
+                <div class="ai-content">
+                    <div class="ai-messages">
+                        <div class="ai-message ai-message-assistant">
+                            <div class="message-content">
+                                I can help you configure settings, explain options, or optimize your setup. What would you like to know?
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ai-suggestions">
+                        <div class="suggestion-title">Try asking:</div>
+                        <button class="suggestion-btn">"Set up email notifications"</button>
+                        <button class="suggestion-btn">"Configure backups"</button>
+                        <button class="suggestion-btn">"Optimize performance"</button>
+                    </div>
+
+                    <div class="ai-input">
+                        <textarea placeholder="Ask AI about settings..." rows="3"></textarea>
+                        <button class="btn-primary">Send</button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <style>
+        .settings-tabs {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--color-border);
+            overflow-x: auto;
+        }
+
+        .settings-tab {
+            padding: 0.75rem 1.5rem;
+            background: none;
+            border: none;
+            border-bottom: 2px solid transparent;
+            cursor: pointer;
+            font-weight: 500;
+            color: var(--color-text-muted);
+            transition: all 0.15s;
+            white-space: nowrap;
+        }
+
+        .settings-tab:hover {
+            color: var(--color-text);
+        }
+
+        .settings-tab.active {
+            color: var(--color-primary);
+            border-bottom-color: var(--color-primary);
+        }
+
+        .setting-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 0;
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .setting-item:last-child {
+            border-bottom: none;
+        }
+
+        .setting-info {
+            flex: 1;
+        }
+
+        .setting-label {
+            font-weight: 500;
+            margin-bottom: 0.25rem;
+        }
+
+        .setting-description {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+        }
+
+        .setting-value {
+            display: flex;
+            align-items: center;
+        }
+
+        .toggle {
+            position: relative;
+            display: inline-block;
+            width: 48px;
+            height: 24px;
+        }
+
+        .toggle input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .toggle-slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: var(--color-border);
+            transition: 0.3s;
+            border-radius: 24px;
+        }
+
+        .toggle-slider:before {
+            position: absolute;
+            content: "";
+            height: 18px;
+            width: 18px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: 0.3s;
+            border-radius: 50%;
+        }
+
+        .toggle input:checked + .toggle-slider {
+            background-color: var(--color-primary);
+        }
+
+        .toggle input:checked + .toggle-slider:before {
+            transform: translateX(24px);
+        }
+
+        .config-files {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .config-file {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem;
+            background: var(--color-bg);
+            border-radius: 0.5rem;
+        }
+
+        .config-file-icon {
+            font-size: 1.5rem;
+        }
+
+        .config-file-info {
+            flex: 1;
+        }
+
+        .config-file-name {
+            font-weight: 500;
+            font-family: monospace;
+            margin-bottom: 0.25rem;
+        }
+
+        .config-file-path {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+        }
+
+        .danger-zone {
+            border: 2px solid var(--color-danger);
+        }
+
+        .danger-zone h2 {
+            color: var(--color-danger);
+        }
+
+        .danger-action {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 0;
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .danger-action:last-child {
+            border-bottom: none;
+        }
+
+        .danger-info {
+            flex: 1;
+        }
+
+        .danger-title {
+            font-weight: 500;
+            margin-bottom: 0.25rem;
+        }
+
+        .danger-description {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+        }
+    </style>
+</body>
+</html>

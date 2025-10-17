@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logs - DBBASIC Studio</title>
+    <link rel="stylesheet" href="../../static/css/admin.css">
+</head>
+<body>
+    <div class="studio-container">
+        <header class="studio-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">DBBASIC Studio</span>
+            </div>
+            <div class="header-actions">
+                <span class="project-name">myblog/</span>
+                <button class="btn-icon" title="Deploy">🚀</button>
+                <button class="btn-icon" title="Settings">⚙️</button>
+            </div>
+        </header>
+
+        <div class="studio-layout">
+            <nav class="sidebar">
+                <a href="../../index.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Dashboard</span>
+                </a>
+                <a href="database.html" class="nav-item">
+                    <span class="nav-icon">🗄️</span>
+                    <span class="nav-label">Database</span>
+                </a>
+                <a href="posts/list.html" class="nav-item">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-label">Posts</span>
+                </a>
+                <a href="users/list.html" class="nav-item">
+                    <span class="nav-icon">👥</span>
+                    <span class="nav-label">Users</span>
+                </a>
+                <div class="nav-divider"></div>
+                <a href="jobs.html" class="nav-item">
+                    <span class="nav-icon">⏰</span>
+                    <span class="nav-label">Jobs</span>
+                </a>
+                <a href="logs.html" class="nav-item active">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Logs</span>
+                </a>
+                <a href="deploy.html" class="nav-item">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-label">Deploy</span>
+                </a>
+            </nav>
+
+            <main class="main-content">
+                <div class="content-header">
+                    <div>
+                        <h1>Logs</h1>
+                        <div class="breadcrumb">Home / Logs</div>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn-secondary">⬇️ Download</button>
+                        <button class="btn-secondary">🗑️ Clear Old</button>
+                    </div>
+                </div>
+
+                <!-- Log Filters -->
+                <div class="card filters-card">
+                    <div class="filters-row">
+                        <select class="filter-select">
+                            <option>All Levels</option>
+                            <option>Error</option>
+                            <option>Warning</option>
+                            <option>Info</option>
+                            <option>Debug</option>
+                        </select>
+                        <select class="filter-select">
+                            <option>All Sources</option>
+                            <option>Application</option>
+                            <option>Database</option>
+                            <option>HTTP</option>
+                            <option>System</option>
+                        </select>
+                        <input type="search" placeholder="Search logs..." class="search-input">
+                        <input type="datetime-local" class="filter-select" placeholder="From">
+                        <input type="datetime-local" class="filter-select" placeholder="To">
+                        <button class="btn-primary">Filter</button>
+                    </div>
+                </div>
+
+                <!-- Live Logs -->
+                <div class="card">
+                    <div class="log-header">
+                        <div>
+                            <h2>Live Logs</h2>
+                            <div class="log-meta">Last updated: Just now • Auto-refresh: ON</div>
+                        </div>
+                        <div class="log-controls">
+                            <button class="btn-icon" title="Pause">⏸️</button>
+                            <button class="btn-icon" title="Clear">🗑️</button>
+                            <button class="btn-icon" title="Settings">⚙️</button>
+                        </div>
+                    </div>
+
+                    <div class="log-viewer">
+                        <div class="log-entry log-info">
+                            <div class="log-time">2025-01-15 14:23:45</div>
+                            <div class="log-level log-level-info">INFO</div>
+                            <div class="log-source">HTTP</div>
+                            <div class="log-message">
+                                <span class="log-method">GET</span>
+                                <span class="log-path">/admin/posts</span>
+                                <span class="log-status status-200">200</span>
+                                <span class="log-duration">12ms</span>
+                            </div>
+                        </div>
+
+                        <div class="log-entry log-info">
+                            <div class="log-time">2025-01-15 14:23:42</div>
+                            <div class="log-level log-level-info">INFO</div>
+                            <div class="log-source">DB</div>
+                            <div class="log-message">
+                                Query: SELECT * FROM posts WHERE published = true
+                                <span class="log-meta">• 145 rows • 3ms</span>
+                            </div>
+                        </div>
+
+                        <div class="log-entry log-warning">
+                            <div class="log-time">2025-01-15 14:23:30</div>
+                            <div class="log-level log-level-warning">WARN</div>
+                            <div class="log-source">APP</div>
+                            <div class="log-message">
+                                Slow query detected: /api/search
+                                <span class="log-meta">• 892ms</span>
+                            </div>
+                        </div>
+
+                        <div class="log-entry log-info">
+                            <div class="log-time">2025-01-15 14:23:15</div>
+                            <div class="log-level log-level-info">INFO</div>
+                            <div class="log-source">HTTP</div>
+                            <div class="log-message">
+                                <span class="log-method">POST</span>
+                                <span class="log-path">/admin/posts/123</span>
+                                <span class="log-status status-200">200</span>
+                                <span class="log-duration">45ms</span>
+                            </div>
+                        </div>
+
+                        <div class="log-entry log-error">
+                            <div class="log-time">2025-01-15 14:22:58</div>
+                            <div class="log-level log-level-error">ERROR</div>
+                            <div class="log-source">APP</div>
+                            <div class="log-message">
+                                Failed to upload image: disk quota exceeded
+                                <details class="log-details">
+                                    <summary>Stack trace</summary>
+                                    <pre>File "/usr/local/lib/python3.12/site-packages/dbbasic/upload.py", line 42
+    upload.save(file, path)
+OSError: [Errno 28] No space left on device</pre>
+                                </details>
+                            </div>
+                        </div>
+
+                        <div class="log-entry log-info">
+                            <div class="log-time">2025-01-15 14:22:45</div>
+                            <div class="log-level log-level-info">INFO</div>
+                            <div class="log-source">SYS</div>
+                            <div class="log-message">
+                                Background job started: resize_images
+                                <span class="log-meta">• PID: 12345</span>
+                            </div>
+                        </div>
+
+                        <div class="log-entry log-debug">
+                            <div class="log-time">2025-01-15 14:22:30</div>
+                            <div class="log-level log-level-debug">DEBUG</div>
+                            <div class="log-source">APP</div>
+                            <div class="log-message">
+                                Cache hit: posts_list_page_1
+                                <span class="log-meta">• 0.2ms</span>
+                            </div>
+                        </div>
+
+                        <div class="log-entry log-info">
+                            <div class="log-time">2025-01-15 14:22:15</div>
+                            <div class="log-level log-level-info">INFO</div>
+                            <div class="log-source">HTTP</div>
+                            <div class="log-message">
+                                <span class="log-method">GET</span>
+                                <span class="log-path">/blog/getting-started</span>
+                                <span class="log-status status-200">200</span>
+                                <span class="log-duration">8ms</span>
+                            </div>
+                        </div>
+
+                        <div class="log-entry log-info">
+                            <div class="log-time">2025-01-15 14:21:52</div>
+                            <div class="log-level log-level-info">INFO</div>
+                            <div class="log-source">AUTH</div>
+                            <div class="log-message">
+                                User logged in: john@example.com
+                                <span class="log-meta">• Session: abc123</span>
+                            </div>
+                        </div>
+
+                        <div class="log-entry log-warning">
+                            <div class="log-time">2025-01-15 14:21:30</div>
+                            <div class="log-level log-level-warning">WARN</div>
+                            <div class="log-source">AUTH</div>
+                            <div class="log-message">
+                                Failed login attempt: admin@example.com
+                                <span class="log-meta">• IP: 192.168.1.100</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="log-footer">
+                        <div class="log-stats">
+                            Showing last 100 entries • 2,456 total today
+                        </div>
+                        <button class="btn-secondary">Load More</button>
+                    </div>
+                </div>
+
+                <!-- Log Statistics -->
+                <div class="card">
+                    <h2>Statistics (Last 24 Hours)</h2>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-label">Total Requests</div>
+                            <div class="stat-number">12,456</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">Errors</div>
+                            <div class="stat-number" style="color: var(--color-danger)">23</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">Warnings</div>
+                            <div class="stat-number" style="color: var(--color-warning)">145</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">Avg Response</div>
+                            <div class="stat-number">24ms</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Commands -->
+                <div class="card">
+                    <h2>Quick Commands</h2>
+                    <div class="command-grid">
+                        <div class="command-item">
+                            <div class="command-title">View Error Logs</div>
+                            <code class="command-code">grep "ERROR" data/logs/app.log</code>
+                            <button class="btn-secondary-small">Copy</button>
+                        </div>
+                        <div class="command-item">
+                            <div class="command-title">Tail Live Logs</div>
+                            <code class="command-code">tail -f data/logs/app.log</code>
+                            <button class="btn-secondary-small">Copy</button>
+                        </div>
+                        <div class="command-item">
+                            <div class="command-title">Count by Level</div>
+                            <code class="command-code">cut -f2 data/logs/app.log | sort | uniq -c</code>
+                            <button class="btn-secondary-small">Copy</button>
+                        </div>
+                        <div class="command-item">
+                            <div class="command-title">Find Slow Requests</div>
+                            <code class="command-code">awk -F'\t' '$5 > 1000' data/logs/http.log</code>
+                            <button class="btn-secondary-small">Copy</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Log Files -->
+                <div class="card">
+                    <h2>Log Files</h2>
+                    <div class="file-list">
+                        <div class="file-item">
+                            <div class="file-icon">📄</div>
+                            <div class="file-info">
+                                <div class="file-name">data/logs/app.log</div>
+                                <div class="file-meta">Application logs • 4.2 MB • Updated 1s ago</div>
+                            </div>
+                            <div class="file-actions">
+                                <button class="btn-secondary-small">View</button>
+                                <button class="btn-secondary-small">Download</button>
+                            </div>
+                        </div>
+
+                        <div class="file-item">
+                            <div class="file-icon">📄</div>
+                            <div class="file-info">
+                                <div class="file-name">data/logs/http.log</div>
+                                <div class="file-meta">HTTP access logs • 8.1 MB • Updated 1s ago</div>
+                            </div>
+                            <div class="file-actions">
+                                <button class="btn-secondary-small">View</button>
+                                <button class="btn-secondary-small">Download</button>
+                            </div>
+                        </div>
+
+                        <div class="file-item">
+                            <div class="file-icon">📄</div>
+                            <div class="file-info">
+                                <div class="file-name">data/logs/errors.log</div>
+                                <div class="file-meta">Error logs only • 234 KB • Updated 5m ago</div>
+                            </div>
+                            <div class="file-actions">
+                                <button class="btn-secondary-small">View</button>
+                                <button class="btn-secondary-small">Download</button>
+                            </div>
+                        </div>
+
+                        <div class="file-item">
+                            <div class="file-icon">📄</div>
+                            <div class="file-info">
+                                <div class="file-name">data/logs/jobs.log</div>
+                                <div class="file-meta">Background jobs • 1.2 MB • Updated 10m ago</div>
+                            </div>
+                            <div class="file-actions">
+                                <button class="btn-secondary-small">View</button>
+                                <button class="btn-secondary-small">Download</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <aside class="ai-assistant">
+                <div class="ai-header">
+                    <span class="ai-icon">🤖</span>
+                    <span class="ai-title">AI Assistant</span>
+                    <button class="ai-toggle">−</button>
+                </div>
+
+                <div class="ai-content">
+                    <div class="ai-messages">
+                        <div class="ai-message ai-message-assistant">
+                            <div class="message-content">
+                                I can help you analyze logs, find errors, or set up monitoring. What would you like to do?
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ai-suggestions">
+                        <div class="suggestion-title">Try asking:</div>
+                        <button class="suggestion-btn">"Show me all errors today"</button>
+                        <button class="suggestion-btn">"Find slow requests"</button>
+                        <button class="suggestion-btn">"Set up error alerts"</button>
+                    </div>
+
+                    <div class="ai-input">
+                        <textarea placeholder="Ask AI about logs..." rows="3"></textarea>
+                        <button class="btn-primary">Send</button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <style>
+        .log-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1rem;
+        }
+
+        .log-meta {
+            font-size: 0.75rem;
+            color: var(--color-text-muted);
+            margin-top: 0.25rem;
+        }
+
+        .log-controls {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .log-viewer {
+            background: #0f172a;
+            color: #e2e8f0;
+            border-radius: 0.5rem;
+            padding: 1rem;
+            font-family: 'Monaco', 'Menlo', monospace;
+            font-size: 0.875rem;
+            max-height: 600px;
+            overflow-y: auto;
+        }
+
+        .log-entry {
+            display: grid;
+            grid-template-columns: 150px 80px 80px 1fr;
+            gap: 1rem;
+            padding: 0.5rem;
+            border-bottom: 1px solid #1e293b;
+            align-items: start;
+        }
+
+        .log-entry:last-child {
+            border-bottom: none;
+        }
+
+        .log-entry.log-error {
+            background: rgba(239, 68, 68, 0.1);
+        }
+
+        .log-entry.log-warning {
+            background: rgba(245, 158, 11, 0.1);
+        }
+
+        .log-time {
+            color: #64748b;
+            font-size: 0.75rem;
+        }
+
+        .log-level {
+            font-weight: 600;
+            font-size: 0.75rem;
+            text-align: center;
+            padding: 0.125rem 0.5rem;
+            border-radius: 0.25rem;
+        }
+
+        .log-level-info {
+            background: rgba(59, 130, 246, 0.2);
+            color: #60a5fa;
+        }
+
+        .log-level-warning {
+            background: rgba(245, 158, 11, 0.2);
+            color: #fbbf24;
+        }
+
+        .log-level-error {
+            background: rgba(239, 68, 68, 0.2);
+            color: #f87171;
+        }
+
+        .log-level-debug {
+            background: rgba(100, 116, 139, 0.2);
+            color: #94a3b8;
+        }
+
+        .log-source {
+            color: #94a3b8;
+            font-size: 0.75rem;
+        }
+
+        .log-message {
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        .log-method {
+            font-weight: 600;
+            color: #60a5fa;
+        }
+
+        .log-path {
+            color: #e2e8f0;
+        }
+
+        .log-status {
+            padding: 0.125rem 0.375rem;
+            border-radius: 0.25rem;
+            font-weight: 600;
+            font-size: 0.75rem;
+        }
+
+        .status-200 {
+            background: rgba(16, 185, 129, 0.2);
+            color: #34d399;
+        }
+
+        .log-duration {
+            color: #64748b;
+            font-size: 0.75rem;
+        }
+
+        .log-meta {
+            color: #64748b;
+            font-size: 0.75rem;
+        }
+
+        .log-details {
+            margin-top: 0.5rem;
+        }
+
+        .log-details summary {
+            cursor: pointer;
+            color: #60a5fa;
+            font-size: 0.75rem;
+        }
+
+        .log-details pre {
+            background: #1e293b;
+            padding: 0.5rem;
+            border-radius: 0.25rem;
+            margin-top: 0.5rem;
+            font-size: 0.75rem;
+            overflow-x: auto;
+        }
+
+        .log-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--color-border);
+        }
+
+        .log-stats {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+        }
+
+        .command-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        .command-item {
+            background: var(--color-bg);
+            border: 1px solid var(--color-border);
+            border-radius: 0.5rem;
+            padding: 1rem;
+        }
+
+        .command-title {
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .command-code {
+            display: block;
+            background: #1e293b;
+            color: #e2e8f0;
+            padding: 0.5rem;
+            border-radius: 0.25rem;
+            font-family: monospace;
+            font-size: 0.75rem;
+            margin-bottom: 0.5rem;
+            overflow-x: auto;
+            white-space: nowrap;
+        }
+
+        .file-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .file-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem;
+            background: var(--color-bg);
+            border: 1px solid var(--color-border);
+            border-radius: 0.5rem;
+        }
+
+        .file-icon {
+            font-size: 1.5rem;
+        }
+
+        .file-info {
+            flex: 1;
+        }
+
+        .file-name {
+            font-weight: 500;
+            font-family: monospace;
+            font-size: 0.875rem;
+        }
+
+        .file-meta {
+            font-size: 0.75rem;
+            color: var(--color-text-muted);
+            margin-top: 0.25rem;
+        }
+
+        .file-actions {
+            display: flex;
+            gap: 0.5rem;
+        }
+    </style>
+</body>
+</html>

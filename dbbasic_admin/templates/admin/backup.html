@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Backup & Restore - DBBASIC Studio</title>
+    <link rel="stylesheet" href="../../static/css/admin.css">
+</head>
+<body>
+    <div class="studio-container">
+        <header class="studio-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">DBBASIC Studio</span>
+            </div>
+            <div class="header-actions">
+                <span class="project-name">myblog/</span>
+                <button class="btn-icon" title="Deploy">🚀</button>
+                <button class="btn-icon" title="Settings">⚙️</button>
+            </div>
+        </header>
+
+        <div class="studio-layout">
+            <nav class="sidebar">
+                <a href="../../index.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Dashboard</span>
+                </a>
+                <a href="code.html" class="nav-item">
+                    <span class="nav-icon">💻</span>
+                    <span class="nav-label">Code</span>
+                </a>
+                <a href="database.html" class="nav-item">
+                    <span class="nav-icon">🗄️</span>
+                    <span class="nav-label">Database</span>
+                </a>
+                <a href="posts/list.html" class="nav-item">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-label">Posts</span>
+                </a>
+                <a href="users/list.html" class="nav-item">
+                    <span class="nav-icon">👥</span>
+                    <span class="nav-label">Users</span>
+                </a>
+                <a href="themes.html" class="nav-item">
+                    <span class="nav-icon">🎨</span>
+                    <span class="nav-label">Themes</span>
+                </a>
+                <a href="media.html" class="nav-item">
+                    <span class="nav-icon">🖼️</span>
+                    <span class="nav-label">Media</span>
+                </a>
+                <div class="nav-divider"></div>
+                <a href="review.html" class="nav-item">
+                    <span class="nav-icon">✅</span>
+                    <span class="nav-label">Review</span>
+                    <span class="nav-badge">3</span>
+                </a>
+                <a href="metrics.html" class="nav-item">
+                    <span class="nav-icon">📈</span>
+                    <span class="nav-label">Metrics</span>
+                </a>
+                <a href="analytics.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Analytics</span>
+                </a>
+                <a href="jobs.html" class="nav-item">
+                    <span class="nav-icon">⏰</span>
+                    <span class="nav-label">Jobs</span>
+                </a>
+                <a href="logs.html" class="nav-item">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Logs</span>
+                </a>
+                <a href="deploy.html" class="nav-item">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-label">Deploy</span>
+                </a>
+                <a href="backup.html" class="nav-item active">
+                    <span class="nav-icon">💾</span>
+                    <span class="nav-label">Backup</span>
+                </a>
+                <a href="settings.html" class="nav-item">
+                    <span class="nav-icon">⚙️</span>
+                    <span class="nav-label">Settings</span>
+                </a>
+            </nav>
+
+            <main class="main-content">
+                <div class="content-header">
+                    <div>
+                        <h1>Backup & Restore</h1>
+                        <div class="breadcrumb">Home / Backup</div>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn-primary">💾 Create Backup Now</button>
+                    </div>
+                </div>
+
+                <!-- Backup Status -->
+                <div class="card backup-status-card">
+                    <div class="backup-status">
+                        <div class="status-icon success">✓</div>
+                        <div class="status-content">
+                            <h2>Backups are Up to Date</h2>
+                            <div class="status-details">
+                                Last backup: <strong>Today at 2:00 AM</strong> • Next backup: <strong>Tomorrow at 2:00 AM</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="backup-actions-grid">
+                    <div class="card action-card">
+                        <div class="action-icon">💾</div>
+                        <h3>Create Backup</h3>
+                        <p>Create a full backup of your site right now</p>
+                        <button class="btn-primary">Create Backup</button>
+                    </div>
+
+                    <div class="card action-card">
+                        <div class="action-icon">⬆️</div>
+                        <h3>Restore from Backup</h3>
+                        <p>Restore your site from a previous backup</p>
+                        <button class="btn-secondary">View Backups</button>
+                    </div>
+
+                    <div class="card action-card">
+                        <div class="action-icon">⬇️</div>
+                        <h3>Download Backup</h3>
+                        <p>Download a backup file to your computer</p>
+                        <button class="btn-secondary">Download Latest</button>
+                    </div>
+
+                    <div class="card action-card">
+                        <div class="action-icon">☁️</div>
+                        <h3>Remote Backup</h3>
+                        <p>Configure automatic off-site backups</p>
+                        <button class="btn-secondary">Configure</button>
+                    </div>
+                </div>
+
+                <!-- Recent Backups -->
+                <div class="card">
+                    <div class="table-header">
+                        <h2>Recent Backups</h2>
+                        <select class="filter-select">
+                            <option>All Backups</option>
+                            <option>Automatic</option>
+                            <option>Manual</option>
+                        </select>
+                    </div>
+
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Type</th>
+                                    <th>Size</th>
+                                    <th>Files</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="backup-date">
+                                            <strong>Today, 2:00 AM</strong>
+                                            <div class="backup-meta">Jan 15, 2025</div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-blue">Automatic</span></td>
+                                    <td>142 MB</td>
+                                    <td>2,456 files</td>
+                                    <td><span class="badge badge-green">✓ Complete</span></td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <button class="btn-icon" title="Restore">⟲</button>
+                                            <button class="btn-icon" title="Download">⬇️</button>
+                                            <button class="btn-icon" title="Delete">🗑️</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="backup-date">
+                                            <strong>Yesterday, 2:00 AM</strong>
+                                            <div class="backup-meta">Jan 14, 2025</div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-blue">Automatic</span></td>
+                                    <td>138 MB</td>
+                                    <td>2,445 files</td>
+                                    <td><span class="badge badge-green">✓ Complete</span></td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <button class="btn-icon" title="Restore">⟲</button>
+                                            <button class="btn-icon" title="Download">⬇️</button>
+                                            <button class="btn-icon" title="Delete">🗑️</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="backup-date">
+                                            <strong>Jan 14, 10:30 AM</strong>
+                                            <div class="backup-meta">Before deploy</div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-purple">Manual</span></td>
+                                    <td>137 MB</td>
+                                    <td>2,442 files</td>
+                                    <td><span class="badge badge-green">✓ Complete</span></td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <button class="btn-icon" title="Restore">⟲</button>
+                                            <button class="btn-icon" title="Download">⬇️</button>
+                                            <button class="btn-icon" title="Delete">🗑️</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="backup-date">
+                                            <strong>Jan 13, 2:00 AM</strong>
+                                            <div class="backup-meta">Jan 13, 2025</div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-blue">Automatic</span></td>
+                                    <td>135 MB</td>
+                                    <td>2,431 files</td>
+                                    <td><span class="badge badge-green">✓ Complete</span></td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <button class="btn-icon" title="Restore">⟲</button>
+                                            <button class="btn-icon" title="Download">⬇️</button>
+                                            <button class="btn-icon" title="Delete">🗑️</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Backup Configuration -->
+                <div class="card">
+                    <h2>Backup Configuration</h2>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">Automatic Backups</div>
+                            <div class="setting-description">Create backups automatically on a schedule</div>
+                        </div>
+                        <div class="setting-value">
+                            <label class="toggle">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">Backup Schedule</div>
+                            <div class="setting-description">When to run automatic backups</div>
+                        </div>
+                        <div class="setting-value">
+                            <select class="form-select" style="width: 200px;">
+                                <option>Every 6 hours</option>
+                                <option>Every 12 hours</option>
+                                <option selected>Daily at 2:00 AM</option>
+                                <option>Weekly</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">Retention Policy</div>
+                            <div class="setting-description">How long to keep old backups</div>
+                        </div>
+                        <div class="setting-value">
+                            <select class="form-select" style="width: 200px;">
+                                <option>7 days</option>
+                                <option>14 days</option>
+                                <option selected>30 days</option>
+                                <option>90 days</option>
+                                <option>Forever</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <div class="setting-label">What to Backup</div>
+                            <div class="setting-description">Select what to include in backups</div>
+                        </div>
+                        <div class="setting-value">
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" checked>
+                                    <span>Database (TSV files)</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" checked>
+                                    <span>Media Files</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" checked>
+                                    <span>Code Files</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox">
+                                    <span>Logs</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="config-actions">
+                        <button class="btn-primary">Save Configuration</button>
+                    </div>
+                </div>
+
+                <!-- Remote Storage -->
+                <div class="card">
+                    <h2>Remote Storage</h2>
+                    <p class="card-description">Store backups off-site for extra protection</p>
+
+                    <div class="remote-storage-options">
+                        <div class="storage-option">
+                            <div class="storage-icon">☁️</div>
+                            <div class="storage-info">
+                                <h3>Amazon S3</h3>
+                                <div class="storage-status">Not configured</div>
+                            </div>
+                            <button class="btn-secondary-small">Configure</button>
+                        </div>
+
+                        <div class="storage-option">
+                            <div class="storage-icon">☁️</div>
+                            <div class="storage-info">
+                                <h3>Backblaze B2</h3>
+                                <div class="storage-status">Not configured</div>
+                            </div>
+                            <button class="btn-secondary-small">Configure</button>
+                        </div>
+
+                        <div class="storage-option">
+                            <div class="storage-icon">🖥️</div>
+                            <div class="storage-info">
+                                <h3>SFTP Server</h3>
+                                <div class="storage-status">Not configured</div>
+                            </div>
+                            <button class="btn-secondary-small">Configure</button>
+                        </div>
+
+                        <div class="storage-option">
+                            <div class="storage-icon">💻</div>
+                            <div class="storage-info">
+                                <h3>Rsync Remote</h3>
+                                <div class="storage-status">Not configured</div>
+                            </div>
+                            <button class="btn-secondary-small">Configure</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backup Command -->
+                <div class="card">
+                    <h2>Manual Backup Commands</h2>
+                    <div class="command-box">
+                        <div class="command-header">
+                            <span>Create backup via command line:</span>
+                            <button class="btn-icon-small">📋 Copy</button>
+                        </div>
+                        <pre><code>$ tar -czf backup-$(date +%Y%m%d-%H%M%S).tar.gz data/ uploads/ routes/ templates/
+$ ls -lh backup-*.tar.gz</code></pre>
+                    </div>
+
+                    <div class="command-box">
+                        <div class="command-header">
+                            <span>Restore from backup:</span>
+                            <button class="btn-icon-small">📋 Copy</button>
+                        </div>
+                        <pre><code>$ tar -xzf backup-20250115-020000.tar.gz
+$ systemctl reload myblog</code></pre>
+                    </div>
+                </div>
+
+                <!-- Backup Data -->
+                <div class="card">
+                    <h2>Backup Metadata</h2>
+                    <div class="data-source">
+                        <div class="data-source-icon">📄</div>
+                        <div class="data-source-info">
+                            <div class="data-source-title">data/backups.tsv</div>
+                            <div class="data-source-description">
+                                Backup history tracked in TSV. Each backup = one row with timestamp, size, file count, status.
+                                Backups stored in <code>backups/</code> directory.
+                            </div>
+                            <div class="data-source-meta">
+                                4 backups • 550 MB total
+                            </div>
+                        </div>
+                        <button class="btn-secondary-small">View TSV</button>
+                    </div>
+                </div>
+            </main>
+
+            <aside class="ai-assistant">
+                <div class="ai-header">
+                    <span class="ai-icon">🤖</span>
+                    <span class="ai-title">AI Assistant</span>
+                    <button class="ai-toggle">−</button>
+                </div>
+
+                <div class="ai-content">
+                    <div class="ai-messages">
+                        <div class="ai-message ai-message-assistant">
+                            <div class="message-content">
+                                I can help you set up automated backups, configure remote storage, or restore from a previous backup. What would you like to do?
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ai-suggestions">
+                        <div class="suggestion-title">Try asking:</div>
+                        <button class="suggestion-btn">"Set up S3 backups"</button>
+                        <button class="suggestion-btn">"Test restore process"</button>
+                        <button class="suggestion-btn">"Optimize backup size"</button>
+                    </div>
+
+                    <div class="ai-input">
+                        <textarea placeholder="Ask AI about backups..." rows="3"></textarea>
+                        <button class="btn-primary">Send</button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <style>
+        .backup-status-card {
+            background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+            border: none;
+        }
+
+        .backup-status {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .status-icon {
+            width: 4rem;
+            height: 4rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            flex-shrink: 0;
+        }
+
+        .status-icon.success {
+            background: var(--color-success);
+            color: white;
+        }
+
+        .status-content h2 {
+            margin: 0 0 0.5rem 0;
+            color: #065f46;
+        }
+
+        .status-details {
+            color: #047857;
+        }
+
+        .backup-actions-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .action-card {
+            text-align: center;
+            padding: 2rem 1.5rem;
+        }
+
+        .action-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .action-card h3 {
+            margin: 0 0 0.5rem 0;
+        }
+
+        .action-card p {
+            color: var(--color-text-muted);
+            font-size: 0.875rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .backup-date strong {
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        .backup-meta {
+            font-size: 0.75rem;
+            color: var(--color-text-muted);
+        }
+
+        .checkbox-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .config-actions {
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--color-border);
+        }
+
+        .card-description {
+            color: var(--color-text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .remote-storage-options {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        .storage-option {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.5rem;
+            background: var(--color-bg);
+            border-radius: 0.5rem;
+            border: 1px solid var(--color-border);
+        }
+
+        .storage-icon {
+            font-size: 2rem;
+        }
+
+        .storage-info {
+            flex: 1;
+        }
+
+        .storage-info h3 {
+            margin: 0 0 0.25rem 0;
+            font-size: 1rem;
+        }
+
+        .storage-status {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+        }
+
+        .command-box {
+            background: #1e293b;
+            color: #e2e8f0;
+            border-radius: 0.5rem;
+            overflow: hidden;
+            margin-bottom: 1rem;
+        }
+
+        .command-box:last-child {
+            margin-bottom: 0;
+        }
+
+        .command-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem 1rem;
+            background: #0f172a;
+            border-bottom: 1px solid #334155;
+            font-size: 0.875rem;
+        }
+
+        .command-box pre {
+            margin: 0;
+            padding: 1rem;
+            overflow-x: auto;
+        }
+
+        .command-box code {
+            font-family: 'Monaco', 'Menlo', monospace;
+            font-size: 0.875rem;
+            line-height: 1.6;
+        }
+
+        .toggle {
+            position: relative;
+            display: inline-block;
+            width: 48px;
+            height: 24px;
+        }
+
+        .toggle input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .toggle-slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: var(--color-border);
+            transition: 0.3s;
+            border-radius: 24px;
+        }
+
+        .toggle-slider:before {
+            position: absolute;
+            content: "";
+            height: 18px;
+            width: 18px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: 0.3s;
+            border-radius: 50%;
+        }
+
+        .toggle input:checked + .toggle-slider {
+            background-color: var(--color-primary);
+        }
+
+        .toggle input:checked + .toggle-slider:before {
+            transform: translateX(24px);
+        }
+    </style>
+</body>
+</html>

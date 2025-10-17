@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBBASIC Studio</title>
+    <link rel="stylesheet" href="static/css/admin.css">
+</head>
+<body>
+    <div class="studio-container">
+        <!-- Top Bar -->
+        <header class="studio-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">DBBASIC Studio</span>
+            </div>
+            <div class="header-actions">
+                <span class="project-name">myblog/</span>
+                <button class="btn-icon" title="Deploy">🚀</button>
+                <button class="btn-icon" title="Settings">⚙️</button>
+            </div>
+        </header>
+
+        <!-- Main Layout -->
+        <div class="studio-layout">
+            <!-- Sidebar Navigation -->
+            <nav class="sidebar" id="admin-sidebar">
+                <!-- Navigation items loaded dynamically -->
+                <div class="nav-loading">Loading...</div>
+            </nav>
+
+            <!-- Main Content Area -->
+            <main class="main-content">
+                <div class="content-header">
+                    <h1>Dashboard</h1>
+                    <div class="breadcrumb">Home / Dashboard</div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <!-- Stats Cards -->
+                    <div class="card stat-card">
+                        <div class="stat-icon">📝</div>
+                        <div class="stat-content">
+                            <div class="stat-label">Total Posts</div>
+                            <div class="stat-value">145</div>
+                            <div class="stat-change">+12 this week</div>
+                        </div>
+                    </div>
+
+                    <div class="card stat-card">
+                        <div class="stat-icon">👥</div>
+                        <div class="stat-content">
+                            <div class="stat-label">Users</div>
+                            <div class="stat-value">23</div>
+                            <div class="stat-change">+3 this week</div>
+                        </div>
+                    </div>
+
+                    <div class="card stat-card">
+                        <div class="stat-icon">💬</div>
+                        <div class="stat-content">
+                            <div class="stat-label">Comments</div>
+                            <div class="stat-value">892</div>
+                            <div class="stat-change">+45 this week</div>
+                        </div>
+                    </div>
+
+                    <div class="card stat-card">
+                        <div class="stat-icon">📊</div>
+                        <div class="stat-content">
+                            <div class="stat-label">Page Views</div>
+                            <div class="stat-value">12.4K</div>
+                            <div class="stat-change">+8% this week</div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Actions -->
+                    <div class="card quick-actions">
+                        <h2>Quick Actions</h2>
+                        <div class="action-grid">
+                            <a href="templates/admin/posts/new.html" class="action-btn">
+                                <span class="action-icon">➕</span>
+                                <span>New Post</span>
+                            </a>
+                            <a href="templates/admin/code.html" class="action-btn">
+                                <span class="action-icon">💻</span>
+                                <span>View Code</span>
+                            </a>
+                            <a href="templates/admin/database.html" class="action-btn">
+                                <span class="action-icon">🗄️</span>
+                                <span>View Data</span>
+                            </a>
+                            <a href="templates/admin/settings.html" class="action-btn">
+                                <span class="action-icon">⚙️</span>
+                                <span>Settings</span>
+                            </a>
+                            <a href="templates/admin/deploy.html" class="action-btn">
+                                <span class="action-icon">🚀</span>
+                                <span>Deploy</span>
+                            </a>
+                            <a href="templates/admin/ai.html" class="action-btn">
+                                <span class="action-icon">🤖</span>
+                                <span>Ask AI</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Recent Activity -->
+                    <div class="card recent-activity">
+                        <h2>Recent Activity</h2>
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <span class="activity-icon">📝</span>
+                                <div class="activity-content">
+                                    <div class="activity-title">New post created</div>
+                                    <div class="activity-meta">"Getting Started with DBBASIC" • 2 hours ago</div>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <span class="activity-icon">👤</span>
+                                <div class="activity-content">
+                                    <div class="activity-title">New user registered</div>
+                                    <div class="activity-meta">alice@example.com • 4 hours ago</div>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <span class="activity-icon">🚀</span>
+                                <div class="activity-content">
+                                    <div class="activity-title">Deployed to production</div>
+                                    <div class="activity-meta">v1.2.3 • 1 day ago</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- System Info -->
+                    <div class="card system-info">
+                        <h2>System Info</h2>
+                        <div class="info-list">
+                            <div class="info-row">
+                                <span class="info-label">Database</span>
+                                <span class="info-value">TSV (3 tables)</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-label">Storage</span>
+                                <span class="info-value">142 MB / 10 GB</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-label">Uptime</span>
+                                <span class="info-value">14 days</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-label">Version</span>
+                                <span class="info-value">DBBASIC 0.1.0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <!-- AI Assistant Sidebar -->
+            <aside class="ai-assistant">
+                <div class="ai-header">
+                    <span class="ai-icon">🤖</span>
+                    <span class="ai-title">AI Assistant</span>
+                    <button class="ai-toggle">−</button>
+                </div>
+
+                <div class="ai-content">
+                    <div class="ai-messages">
+                        <div class="ai-message ai-message-assistant">
+                            <div class="message-content">
+                                Hi! I can help you build features, modify your database, or deploy your app. What would you like to do?
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ai-suggestions">
+                        <div class="suggestion-title">Try asking:</div>
+                        <button class="suggestion-btn">"Add image uploads to posts"</button>
+                        <button class="suggestion-btn">"Create a comments table"</button>
+                        <button class="suggestion-btn">"Deploy to production"</button>
+                    </div>
+
+                    <div class="ai-input">
+                        <textarea placeholder="Ask AI to modify your app..." rows="3"></textarea>
+                        <button class="btn-primary">Send</button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <script>
+        // Load navigation dynamically from API
+        async function loadNavigation() {
+            try {
+                const response = await fetch('/admin/api/nav');
+                const navItems = await response.json();
+                const sidebar = document.getElementById('admin-sidebar');
+
+                // Clear loading message
+                sidebar.innerHTML = '';
+
+                // Get current path for active state
+                const currentPath = window.location.pathname;
+
+                // Build nav HTML
+                let lastOrder = -1;
+                navItems.forEach(item => {
+                    // Add divider if order jumps significantly (e.g., between content and system sections)
+                    if (lastOrder >= 0 && item.order - lastOrder > 15) {
+                        const divider = document.createElement('div');
+                        divider.className = 'nav-divider';
+                        sidebar.appendChild(divider);
+                    }
+
+                    // Create nav item
+                    const navItem = document.createElement('a');
+                    navItem.href = item.href;
+                    navItem.className = 'nav-item';
+
+                    // Mark as active if current page
+                    if (currentPath === item.href || currentPath.endsWith(item.href)) {
+                        navItem.classList.add('active');
+                    }
+
+                    // Icon
+                    const icon = document.createElement('span');
+                    icon.className = 'nav-icon';
+                    icon.textContent = item.icon || '•';
+                    navItem.appendChild(icon);
+
+                    // Label
+                    const label = document.createElement('span');
+                    label.className = 'nav-label';
+                    label.textContent = item.label;
+                    navItem.appendChild(label);
+
+                    // Badge (if present)
+                    if (item.badge) {
+                        const badge = document.createElement('span');
+                        badge.className = 'nav-badge';
+                        badge.textContent = item.badge;
+                        navItem.appendChild(badge);
+                    }
+
+                    sidebar.appendChild(navItem);
+                    lastOrder = item.order;
+                });
+            } catch (error) {
+                console.error('Failed to load navigation:', error);
+                document.getElementById('admin-sidebar').innerHTML = '<div class="nav-error">Failed to load navigation</div>';
+            }
+        }
+
+        // Load navigation on page load
+        document.addEventListener('DOMContentLoaded', loadNavigation);
+    </script>
+</body>
+</html>

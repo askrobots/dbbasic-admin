@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Post - DBBASIC Studio</title>
+    <link rel="stylesheet" href="../../../static/css/admin.css">
+</head>
+<body>
+    <div class="studio-container">
+        <header class="studio-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">DBBASIC Studio</span>
+            </div>
+            <div class="header-actions">
+                <span class="project-name">myblog/</span>
+                <button class="btn-icon" title="Deploy">🚀</button>
+                <button class="btn-icon" title="Settings">⚙️</button>
+            </div>
+        </header>
+
+        <div class="studio-layout">
+            <nav class="sidebar">
+                <a href="../../../index.html" class="nav-item">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Dashboard</span>
+                </a>
+                <a href="../database.html" class="nav-item">
+                    <span class="nav-icon">🗄️</span>
+                    <span class="nav-label">Database</span>
+                </a>
+                <a href="list.html" class="nav-item active">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-label">Posts</span>
+                </a>
+                <a href="../users/list.html" class="nav-item">
+                    <span class="nav-icon">👥</span>
+                    <span class="nav-label">Users</span>
+                </a>
+                <div class="nav-divider"></div>
+                <a href="../jobs.html" class="nav-item">
+                    <span class="nav-icon">⏰</span>
+                    <span class="nav-label">Jobs</span>
+                </a>
+                <a href="../logs.html" class="nav-item">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Logs</span>
+                </a>
+                <a href="../deploy.html" class="nav-item">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-label">Deploy</span>
+                </a>
+            </nav>
+
+            <main class="main-content">
+                <div class="content-header">
+                    <div>
+                        <h1>New Post</h1>
+                        <div class="breadcrumb">Home / Posts / New</div>
+                    </div>
+                    <div class="header-actions">
+                        <a href="list.html" class="btn-secondary">Cancel</a>
+                        <button class="btn-primary">Create Post</button>
+                    </div>
+                </div>
+
+                <div class="editor-layout">
+                    <div class="editor-main">
+                        <div class="card">
+                            <div class="form-group">
+                                <label for="title">Title</label>
+                                <input type="text" id="title" class="form-input" placeholder="Enter post title..." autofocus>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="slug">Slug <span class="label-hint">(auto-generated)</span></label>
+                                <input type="text" id="slug" class="form-input" placeholder="post-slug">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="body">Content</label>
+                                <div class="editor-toolbar">
+                                    <button class="toolbar-btn" title="Bold">B</button>
+                                    <button class="toolbar-btn" title="Italic">I</button>
+                                    <button class="toolbar-btn" title="Link">🔗</button>
+                                    <button class="toolbar-btn" title="Image">🖼️</button>
+                                    <button class="toolbar-btn" title="Code">{'<>'}</button>
+                                    <div class="toolbar-divider"></div>
+                                    <button class="toolbar-btn" title="AI Help">🤖</button>
+                                    <button class="toolbar-btn" title="Preview">👁️</button>
+                                </div>
+                                <textarea id="body" class="form-textarea editor-textarea" rows="20" placeholder="Write your post content here...
+
+Supports Markdown:
+- **bold** and *italic*
+- [links](url)
+- ```code blocks```
+- And more..."></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <aside class="editor-sidebar">
+                        <div class="card sidebar-card">
+                            <h3>Publish</h3>
+                            <div class="form-group">
+                                <label for="status">Status</label>
+                                <select id="status" class="form-select">
+                                    <option value="draft" selected>Draft</option>
+                                    <option value="published">Published</option>
+                                    <option value="scheduled">Scheduled</option>
+                                </select>
+                            </div>
+                            <div class="card-actions">
+                                <button class="btn-secondary">Save Draft</button>
+                                <button class="btn-primary">Publish</button>
+                            </div>
+                        </div>
+
+                        <div class="card sidebar-card">
+                            <h3>Category</h3>
+                            <div class="form-group">
+                                <select class="form-select">
+                                    <option value="">Select category...</option>
+                                    <option value="tutorials">Tutorials</option>
+                                    <option value="news">News</option>
+                                    <option value="guides">Guides</option>
+                                </select>
+                            </div>
+
+                            <h3>Tags</h3>
+                            <input type="text" class="form-input" placeholder="Add tags...">
+                            <div class="form-hint">Separate with commas or Enter</div>
+                        </div>
+                    </aside>
+                </div>
+            </main>
+
+            <aside class="ai-assistant">
+                <div class="ai-header">
+                    <span class="ai-icon">🤖</span>
+                    <span class="ai-title">AI Writing Assistant</span>
+                    <button class="ai-toggle">−</button>
+                </div>
+
+                <div class="ai-content">
+                    <div class="ai-messages">
+                        <div class="ai-message ai-message-assistant">
+                            <div class="message-content">
+                                Ready to help you write! I can:
+                                <ul>
+                                    <li>Generate post ideas</li>
+                                    <li>Write sections for you</li>
+                                    <li>Improve your writing</li>
+                                    <li>Add code examples</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ai-suggestions">
+                        <div class="suggestion-title">Quick actions:</div>
+                        <button class="suggestion-btn">"Write intro about..."</button>
+                        <button class="suggestion-btn">"Add code example for..."</button>
+                        <button class="suggestion-btn">"Suggest post topics"</button>
+                    </div>
+
+                    <div class="ai-input">
+                        <textarea placeholder="Ask AI to help write..." rows="3"></textarea>
+                        <button class="btn-primary">Send</button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+</body>
+</html>
