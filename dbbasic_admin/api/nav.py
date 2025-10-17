@@ -6,10 +6,11 @@ Returns: JSON array of navigation items
 """
 
 import json
+from dbbasic_web.responses import json as json_response
 from dbbasic_admin.admin import build_nav
 
 
-def GET(request):
+def handle(request):
     """
     Return navigation items as JSON.
 
@@ -21,12 +22,5 @@ def GET(request):
     """
     nav_items = build_nav()
 
-    # Return as JSON
-    return {
-        'status': 200,
-        'headers': {
-            'Content-Type': 'application/json',
-            'Cache-Control': 'max-age=60'  # Cache for 60 seconds
-        },
-        'body': json.dumps(nav_items, indent=2)
-    }
+    # Return as JSON using dbbasic_web's json response helper
+    return json_response(json.dumps(nav_items, indent=2))
